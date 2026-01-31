@@ -1,0 +1,6482 @@
+[
+  {
+    "Date": "2023-01-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "137",
+    "Temperature (°C)": "26.7",
+    "Wind Speed (m/s)": "1.69",
+    "Humidity (%)": "27"
+  },
+  {
+    "Date": "2023-01-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "183",
+    "Temperature (°C)": "10.6",
+    "Wind Speed (m/s)": "0.53",
+    "Humidity (%)": "65"
+  },
+  {
+    "Date": "2023-01-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "130",
+    "Temperature (°C)": "32.1",
+    "Wind Speed (m/s)": "6.28",
+    "Humidity (%)": "68"
+  },
+  {
+    "Date": "2023-01-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "87",
+    "Temperature (°C)": "15.3",
+    "Wind Speed (m/s)": "2.91",
+    "Humidity (%)": "79"
+  },
+  {
+    "Date": "2023-01-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "106",
+    "Temperature (°C)": "33.6",
+    "Wind Speed (m/s)": "3.17",
+    "Humidity (%)": "73"
+  },
+  {
+    "Date": "2023-01-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "100",
+    "Temperature (°C)": "17.1",
+    "Wind Speed (m/s)": "0.95",
+    "Humidity (%)": "83"
+  },
+  {
+    "Date": "2023-01-15",
+    "City": "Ahmedabad",
+    "State": "Gujarat",
+    "AQI": "248",
+    "Temperature (°C)": "14.6",
+    "Wind Speed (m/s)": "1.5",
+    "Humidity (%)": "83"
+  },
+  {
+    "Date": "2023-01-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "156",
+    "Temperature (°C)": "34.8",
+    "Wind Speed (m/s)": "3.47",
+    "Humidity (%)": "55"
+  },
+  {
+    "Date": "2023-01-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "218",
+    "Temperature (°C)": "15.4",
+    "Wind Speed (m/s)": "1.13",
+    "Humidity (%)": "70"
+  },
+  {
+    "Date": "2023-01-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "220",
+    "Temperature (°C)": "16.9",
+    "Wind Speed (m/s)": "2.12",
+    "Humidity (%)": "35"
+  },
+  {
+    "Date": "2023-01-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "235",
+    "Temperature (°C)": "36.4",
+    "Wind Speed (m/s)": "4.79",
+    "Humidity (%)": "41"
+  },
+  {
+    "Date": "2023-01-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "41",
+    "Temperature (°C)": "35.7",
+    "Wind Speed (m/s)": "4.24",
+    "Humidity (%)": "78"
+  },
+  {
+    "Date": "2023-01-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "230",
+    "Temperature (°C)": "17.4",
+    "Wind Speed (m/s)": "2.24",
+    "Humidity (%)": "41"
+  },
+  {
+    "Date": "2023-01-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "128",
+    "Temperature (°C)": "39.6",
+    "Wind Speed (m/s)": "6.39",
+    "Humidity (%)": "31"
+  },
+  {
+    "Date": "2023-01-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "128",
+    "Temperature (°C)": "23.0",
+    "Wind Speed (m/s)": "3.55",
+    "Humidity (%)": "66"
+  },
+  {
+    "Date": "2023-01-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "122",
+    "Temperature (°C)": "30.3",
+    "Wind Speed (m/s)": "5.34",
+    "Humidity (%)": "62"
+  },
+  {
+    "Date": "2023-01-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "192",
+    "Temperature (°C)": "34.1",
+    "Wind Speed (m/s)": "5.55",
+    "Humidity (%)": "66"
+  },
+  {
+    "Date": "2023-01-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "239",
+    "Temperature (°C)": "21.1",
+    "Wind Speed (m/s)": "5.35",
+    "Humidity (%)": "79"
+  },
+  {
+    "Date": "2023-01-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "54",
+    "Temperature (°C)": "41.1",
+    "Wind Speed (m/s)": "3.33",
+    "Humidity (%)": "46"
+  },
+  {
+    "Date": "2023-01-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "101",
+    "Temperature (°C)": "24.2",
+    "Wind Speed (m/s)": "4.01",
+    "Humidity (%)": "84"
+  },
+  {
+    "Date": "2023-02-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "98",
+    "Temperature (°C)": "23.6",
+    "Wind Speed (m/s)": "3.72",
+    "Humidity (%)": "74"
+  },
+  {
+    "Date": "2023-02-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "124",
+    "Temperature (°C)": "27.6",
+    "Wind Speed (m/s)": "4.6",
+    "Humidity (%)": "55"
+  },
+  {
+    "Date": "2023-02-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "173",
+    "Temperature (°C)": "13.0",
+    "Wind Speed (m/s)": "0.59",
+    "Humidity (%)": "30"
+  },
+  {
+    "Date": "2023-02-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "140",
+    "Temperature (°C)": "11.7",
+    "Wind Speed (m/s)": "4.32",
+    "Humidity (%)": "21"
+  },
+  {
+    "Date": "2023-02-15",
+    "City": "Dehradun",
+    "State": "Uttarakhand",
+    "AQI": "54",
+    "Temperature (°C)": "25.9",
+    "Wind Speed (m/s)": "0.7",
+    "Humidity (%)": "52"
+  },
+  {
+    "Date": "2023-02-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "174",
+    "Temperature (°C)": "28.8",
+    "Wind Speed (m/s)": "4.41",
+    "Humidity (%)": "74"
+  },
+  {
+    "Date": "2023-02-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "98",
+    "Temperature (°C)": "31.4",
+    "Wind Speed (m/s)": "6.1",
+    "Humidity (%)": "33"
+  },
+  {
+    "Date": "2023-02-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "171",
+    "Temperature (°C)": "40.3",
+    "Wind Speed (m/s)": "3.59",
+    "Humidity (%)": "64"
+  },
+  {
+    "Date": "2023-02-15",
+    "City": "Ahmedabad",
+    "State": "Gujarat",
+    "AQI": "159",
+    "Temperature (°C)": "24.7",
+    "Wind Speed (m/s)": "5.95",
+    "Humidity (%)": "27"
+  },
+  {
+    "Date": "2023-02-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "250",
+    "Temperature (°C)": "37.5",
+    "Wind Speed (m/s)": "4.5",
+    "Humidity (%)": "52"
+  },
+  {
+    "Date": "2023-02-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "76",
+    "Temperature (°C)": "37.1",
+    "Wind Speed (m/s)": "3.13",
+    "Humidity (%)": "49"
+  },
+  {
+    "Date": "2023-02-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "214",
+    "Temperature (°C)": "33.9",
+    "Wind Speed (m/s)": "6.43",
+    "Humidity (%)": "40"
+  },
+  {
+    "Date": "2023-02-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "128",
+    "Temperature (°C)": "32.9",
+    "Wind Speed (m/s)": "1.85",
+    "Humidity (%)": "75"
+  },
+  {
+    "Date": "2023-02-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "115",
+    "Temperature (°C)": "40.7",
+    "Wind Speed (m/s)": "3.99",
+    "Humidity (%)": "88"
+  },
+  {
+    "Date": "2023-02-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "153",
+    "Temperature (°C)": "12.8",
+    "Wind Speed (m/s)": "4.58",
+    "Humidity (%)": "32"
+  },
+  {
+    "Date": "2023-02-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "202",
+    "Temperature (°C)": "35.6",
+    "Wind Speed (m/s)": "1.46",
+    "Humidity (%)": "86"
+  },
+  {
+    "Date": "2023-02-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "177",
+    "Temperature (°C)": "33.1",
+    "Wind Speed (m/s)": "2.49",
+    "Humidity (%)": "25"
+  },
+  {
+    "Date": "2023-02-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "237",
+    "Temperature (°C)": "13.9",
+    "Wind Speed (m/s)": "2.91",
+    "Humidity (%)": "26"
+  },
+  {
+    "Date": "2023-02-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "209",
+    "Temperature (°C)": "34.2",
+    "Wind Speed (m/s)": "5.59",
+    "Humidity (%)": "80"
+  },
+  {
+    "Date": "2023-02-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "197",
+    "Temperature (°C)": "13.7",
+    "Wind Speed (m/s)": "6.07",
+    "Humidity (%)": "84"
+  },
+  {
+    "Date": "2023-03-15",
+    "City": "Vadodara",
+    "State": "Gujarat",
+    "AQI": "93",
+    "Temperature (°C)": "40.0",
+    "Wind Speed (m/s)": "3.9",
+    "Humidity (%)": "29"
+  },
+  {
+    "Date": "2023-03-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "195",
+    "Temperature (°C)": "15.6",
+    "Wind Speed (m/s)": "2.63",
+    "Humidity (%)": "51"
+  },
+  {
+    "Date": "2023-03-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "92",
+    "Temperature (°C)": "26.7",
+    "Wind Speed (m/s)": "1.61",
+    "Humidity (%)": "85"
+  },
+  {
+    "Date": "2023-03-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "94",
+    "Temperature (°C)": "35.9",
+    "Wind Speed (m/s)": "2.09",
+    "Humidity (%)": "81"
+  },
+  {
+    "Date": "2023-03-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "80",
+    "Temperature (°C)": "38.5",
+    "Wind Speed (m/s)": "0.88",
+    "Humidity (%)": "64"
+  },
+  {
+    "Date": "2023-03-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "202",
+    "Temperature (°C)": "15.0",
+    "Wind Speed (m/s)": "1.4",
+    "Humidity (%)": "63"
+  },
+  {
+    "Date": "2023-03-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "124",
+    "Temperature (°C)": "29.0",
+    "Wind Speed (m/s)": "2.23",
+    "Humidity (%)": "61"
+  },
+  {
+    "Date": "2023-03-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "115",
+    "Temperature (°C)": "15.0",
+    "Wind Speed (m/s)": "4.34",
+    "Humidity (%)": "40"
+  },
+  {
+    "Date": "2023-03-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "85",
+    "Temperature (°C)": "25.4",
+    "Wind Speed (m/s)": "2.28",
+    "Humidity (%)": "83"
+  },
+  {
+    "Date": "2023-03-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "52",
+    "Temperature (°C)": "19.4",
+    "Wind Speed (m/s)": "5.0",
+    "Humidity (%)": "43"
+  },
+  {
+    "Date": "2023-03-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "232",
+    "Temperature (°C)": "19.2",
+    "Wind Speed (m/s)": "5.12",
+    "Humidity (%)": "75"
+  },
+  {
+    "Date": "2023-03-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "68",
+    "Temperature (°C)": "35.2",
+    "Wind Speed (m/s)": "3.09",
+    "Humidity (%)": "21"
+  },
+  {
+    "Date": "2023-03-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "148",
+    "Temperature (°C)": "18.2",
+    "Wind Speed (m/s)": "4.88",
+    "Humidity (%)": "61"
+  },
+  {
+    "Date": "2023-03-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "196",
+    "Temperature (°C)": "12.9",
+    "Wind Speed (m/s)": "3.89",
+    "Humidity (%)": "48"
+  },
+  {
+    "Date": "2023-03-15",
+    "City": "Dehradun",
+    "State": "Uttarakhand",
+    "AQI": "216",
+    "Temperature (°C)": "26.3",
+    "Wind Speed (m/s)": "6.62",
+    "Humidity (%)": "32"
+  },
+  {
+    "Date": "2023-03-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "98",
+    "Temperature (°C)": "10.1",
+    "Wind Speed (m/s)": "2.51",
+    "Humidity (%)": "70"
+  },
+  {
+    "Date": "2023-03-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "53",
+    "Temperature (°C)": "34.0",
+    "Wind Speed (m/s)": "5.19",
+    "Humidity (%)": "75"
+  },
+  {
+    "Date": "2023-03-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "108",
+    "Temperature (°C)": "36.4",
+    "Wind Speed (m/s)": "2.34",
+    "Humidity (%)": "33"
+  },
+  {
+    "Date": "2023-03-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "69",
+    "Temperature (°C)": "15.9",
+    "Wind Speed (m/s)": "5.01",
+    "Humidity (%)": "20"
+  },
+  {
+    "Date": "2023-03-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "192",
+    "Temperature (°C)": "40.0",
+    "Wind Speed (m/s)": "5.41",
+    "Humidity (%)": "49"
+  },
+  {
+    "Date": "2023-04-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "75",
+    "Temperature (°C)": "41.3",
+    "Wind Speed (m/s)": "1.78",
+    "Humidity (%)": "61"
+  },
+  {
+    "Date": "2023-04-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "81",
+    "Temperature (°C)": "22.7",
+    "Wind Speed (m/s)": "1.49",
+    "Humidity (%)": "28"
+  },
+  {
+    "Date": "2023-04-15",
+    "City": "Vadodara",
+    "State": "Gujarat",
+    "AQI": "109",
+    "Temperature (°C)": "33.8",
+    "Wind Speed (m/s)": "3.43",
+    "Humidity (%)": "62"
+  },
+  {
+    "Date": "2023-04-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "205",
+    "Temperature (°C)": "37.4",
+    "Wind Speed (m/s)": "6.86",
+    "Humidity (%)": "77"
+  },
+  {
+    "Date": "2023-04-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "86",
+    "Temperature (°C)": "38.9",
+    "Wind Speed (m/s)": "2.79",
+    "Humidity (%)": "60"
+  },
+  {
+    "Date": "2023-04-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "235",
+    "Temperature (°C)": "26.6",
+    "Wind Speed (m/s)": "1.03",
+    "Humidity (%)": "65"
+  },
+  {
+    "Date": "2023-04-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "136",
+    "Temperature (°C)": "24.6",
+    "Wind Speed (m/s)": "4.71",
+    "Humidity (%)": "30"
+  },
+  {
+    "Date": "2023-04-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "138",
+    "Temperature (°C)": "33.9",
+    "Wind Speed (m/s)": "3.72",
+    "Humidity (%)": "59"
+  },
+  {
+    "Date": "2023-04-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "59",
+    "Temperature (°C)": "15.3",
+    "Wind Speed (m/s)": "5.42",
+    "Humidity (%)": "29"
+  },
+  {
+    "Date": "2023-04-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "105",
+    "Temperature (°C)": "36.2",
+    "Wind Speed (m/s)": "6.33",
+    "Humidity (%)": "66"
+  },
+  {
+    "Date": "2023-04-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "224",
+    "Temperature (°C)": "37.7",
+    "Wind Speed (m/s)": "5.95",
+    "Humidity (%)": "48"
+  },
+  {
+    "Date": "2023-04-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "107",
+    "Temperature (°C)": "16.3",
+    "Wind Speed (m/s)": "3.11",
+    "Humidity (%)": "75"
+  },
+  {
+    "Date": "2023-04-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "113",
+    "Temperature (°C)": "11.2",
+    "Wind Speed (m/s)": "6.69",
+    "Humidity (%)": "20"
+  },
+  {
+    "Date": "2023-04-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "114",
+    "Temperature (°C)": "16.0",
+    "Wind Speed (m/s)": "4.39",
+    "Humidity (%)": "84"
+  },
+  {
+    "Date": "2023-04-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "220",
+    "Temperature (°C)": "38.0",
+    "Wind Speed (m/s)": "3.67",
+    "Humidity (%)": "53"
+  },
+  {
+    "Date": "2023-04-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "59",
+    "Temperature (°C)": "16.4",
+    "Wind Speed (m/s)": "3.85",
+    "Humidity (%)": "48"
+  },
+  {
+    "Date": "2023-04-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "46",
+    "Temperature (°C)": "26.1",
+    "Wind Speed (m/s)": "0.59",
+    "Humidity (%)": "89"
+  },
+  {
+    "Date": "2023-04-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "131",
+    "Temperature (°C)": "24.1",
+    "Wind Speed (m/s)": "5.62",
+    "Humidity (%)": "86"
+  },
+  {
+    "Date": "2023-04-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "173",
+    "Temperature (°C)": "37.1",
+    "Wind Speed (m/s)": "2.09",
+    "Humidity (%)": "47"
+  },
+  {
+    "Date": "2023-04-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "223",
+    "Temperature (°C)": "38.4",
+    "Wind Speed (m/s)": "6.24",
+    "Humidity (%)": "32"
+  },
+  {
+    "Date": "2023-05-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "78",
+    "Temperature (°C)": "38.0",
+    "Wind Speed (m/s)": "3.82",
+    "Humidity (%)": "78"
+  },
+  {
+    "Date": "2023-05-15",
+    "City": "Dehradun",
+    "State": "Uttarakhand",
+    "AQI": "142",
+    "Temperature (°C)": "15.7",
+    "Wind Speed (m/s)": "6.48",
+    "Humidity (%)": "81"
+  },
+  {
+    "Date": "2023-05-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "221",
+    "Temperature (°C)": "19.5",
+    "Wind Speed (m/s)": "0.96",
+    "Humidity (%)": "70"
+  },
+  {
+    "Date": "2023-05-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "250",
+    "Temperature (°C)": "31.8",
+    "Wind Speed (m/s)": "4.5",
+    "Humidity (%)": "42"
+  },
+  {
+    "Date": "2023-05-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "50",
+    "Temperature (°C)": "40.9",
+    "Wind Speed (m/s)": "4.23",
+    "Humidity (%)": "70"
+  },
+  {
+    "Date": "2023-05-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "155",
+    "Temperature (°C)": "15.9",
+    "Wind Speed (m/s)": "5.96",
+    "Humidity (%)": "50"
+  },
+  {
+    "Date": "2023-05-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "145",
+    "Temperature (°C)": "17.6",
+    "Wind Speed (m/s)": "4.44",
+    "Humidity (%)": "72"
+  },
+  {
+    "Date": "2023-05-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "137",
+    "Temperature (°C)": "39.7",
+    "Wind Speed (m/s)": "4.46",
+    "Humidity (%)": "69"
+  },
+  {
+    "Date": "2023-05-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "232",
+    "Temperature (°C)": "40.6",
+    "Wind Speed (m/s)": "5.4",
+    "Humidity (%)": "75"
+  },
+  {
+    "Date": "2023-05-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "133",
+    "Temperature (°C)": "15.6",
+    "Wind Speed (m/s)": "4.76",
+    "Humidity (%)": "63"
+  },
+  {
+    "Date": "2023-05-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "237",
+    "Temperature (°C)": "40.9",
+    "Wind Speed (m/s)": "5.35",
+    "Humidity (%)": "37"
+  },
+  {
+    "Date": "2023-05-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "132",
+    "Temperature (°C)": "30.9",
+    "Wind Speed (m/s)": "3.68",
+    "Humidity (%)": "37"
+  },
+  {
+    "Date": "2023-05-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "201",
+    "Temperature (°C)": "21.0",
+    "Wind Speed (m/s)": "2.63",
+    "Humidity (%)": "72"
+  },
+  {
+    "Date": "2023-05-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "64",
+    "Temperature (°C)": "17.8",
+    "Wind Speed (m/s)": "3.79",
+    "Humidity (%)": "56"
+  },
+  {
+    "Date": "2023-05-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "246",
+    "Temperature (°C)": "30.9",
+    "Wind Speed (m/s)": "4.44",
+    "Humidity (%)": "20"
+  },
+  {
+    "Date": "2023-05-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "144",
+    "Temperature (°C)": "39.5",
+    "Wind Speed (m/s)": "1.85",
+    "Humidity (%)": "67"
+  },
+  {
+    "Date": "2023-05-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "98",
+    "Temperature (°C)": "39.3",
+    "Wind Speed (m/s)": "1.52",
+    "Humidity (%)": "47"
+  },
+  {
+    "Date": "2023-05-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "149",
+    "Temperature (°C)": "22.7",
+    "Wind Speed (m/s)": "6.36",
+    "Humidity (%)": "50"
+  },
+  {
+    "Date": "2023-05-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "158",
+    "Temperature (°C)": "19.5",
+    "Wind Speed (m/s)": "2.58",
+    "Humidity (%)": "64"
+  },
+  {
+    "Date": "2023-05-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "199",
+    "Temperature (°C)": "36.6",
+    "Wind Speed (m/s)": "1.27",
+    "Humidity (%)": "82"
+  },
+  {
+    "Date": "2023-06-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "231",
+    "Temperature (°C)": "37.5",
+    "Wind Speed (m/s)": "5.52",
+    "Humidity (%)": "21"
+  },
+  {
+    "Date": "2023-06-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "222",
+    "Temperature (°C)": "13.4",
+    "Wind Speed (m/s)": "2.89",
+    "Humidity (%)": "73"
+  },
+  {
+    "Date": "2023-06-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "153",
+    "Temperature (°C)": "32.9",
+    "Wind Speed (m/s)": "3.84",
+    "Humidity (%)": "58"
+  },
+  {
+    "Date": "2023-06-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "41",
+    "Temperature (°C)": "20.1",
+    "Wind Speed (m/s)": "2.42",
+    "Humidity (%)": "67"
+  },
+  {
+    "Date": "2023-06-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "134",
+    "Temperature (°C)": "36.3",
+    "Wind Speed (m/s)": "1.64",
+    "Humidity (%)": "90"
+  },
+  {
+    "Date": "2023-06-15",
+    "City": "Vadodara",
+    "State": "Gujarat",
+    "AQI": "101",
+    "Temperature (°C)": "39.7",
+    "Wind Speed (m/s)": "6.51",
+    "Humidity (%)": "77"
+  },
+  {
+    "Date": "2023-06-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "124",
+    "Temperature (°C)": "39.6",
+    "Wind Speed (m/s)": "0.7",
+    "Humidity (%)": "24"
+  },
+  {
+    "Date": "2023-06-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "225",
+    "Temperature (°C)": "36.9",
+    "Wind Speed (m/s)": "1.6",
+    "Humidity (%)": "86"
+  },
+  {
+    "Date": "2023-06-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "114",
+    "Temperature (°C)": "11.0",
+    "Wind Speed (m/s)": "5.54",
+    "Humidity (%)": "56"
+  },
+  {
+    "Date": "2023-06-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "84",
+    "Temperature (°C)": "38.2",
+    "Wind Speed (m/s)": "6.47",
+    "Humidity (%)": "32"
+  },
+  {
+    "Date": "2023-06-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "62",
+    "Temperature (°C)": "17.2",
+    "Wind Speed (m/s)": "5.75",
+    "Humidity (%)": "59"
+  },
+  {
+    "Date": "2023-06-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "222",
+    "Temperature (°C)": "25.1",
+    "Wind Speed (m/s)": "3.86",
+    "Humidity (%)": "70"
+  },
+  {
+    "Date": "2023-06-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "234",
+    "Temperature (°C)": "39.2",
+    "Wind Speed (m/s)": "4.63",
+    "Humidity (%)": "50"
+  },
+  {
+    "Date": "2023-06-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "127",
+    "Temperature (°C)": "40.1",
+    "Wind Speed (m/s)": "6.42",
+    "Humidity (%)": "61"
+  },
+  {
+    "Date": "2023-06-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "189",
+    "Temperature (°C)": "15.2",
+    "Wind Speed (m/s)": "3.19",
+    "Humidity (%)": "23"
+  },
+  {
+    "Date": "2023-06-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "241",
+    "Temperature (°C)": "39.8",
+    "Wind Speed (m/s)": "2.63",
+    "Humidity (%)": "32"
+  },
+  {
+    "Date": "2023-06-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "152",
+    "Temperature (°C)": "27.8",
+    "Wind Speed (m/s)": "4.54",
+    "Humidity (%)": "49"
+  },
+  {
+    "Date": "2023-06-15",
+    "City": "Dehradun",
+    "State": "Uttarakhand",
+    "AQI": "123",
+    "Temperature (°C)": "14.2",
+    "Wind Speed (m/s)": "3.68",
+    "Humidity (%)": "43"
+  },
+  {
+    "Date": "2023-06-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "214",
+    "Temperature (°C)": "32.1",
+    "Wind Speed (m/s)": "2.35",
+    "Humidity (%)": "63"
+  },
+  {
+    "Date": "2023-06-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "162",
+    "Temperature (°C)": "17.9",
+    "Wind Speed (m/s)": "6.38",
+    "Humidity (%)": "53"
+  },
+  {
+    "Date": "2023-07-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "192",
+    "Temperature (°C)": "14.4",
+    "Wind Speed (m/s)": "2.14",
+    "Humidity (%)": "68"
+  },
+  {
+    "Date": "2023-07-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "156",
+    "Temperature (°C)": "23.4",
+    "Wind Speed (m/s)": "3.11",
+    "Humidity (%)": "26"
+  },
+  {
+    "Date": "2023-07-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "67",
+    "Temperature (°C)": "20.9",
+    "Wind Speed (m/s)": "2.53",
+    "Humidity (%)": "76"
+  },
+  {
+    "Date": "2023-07-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "91",
+    "Temperature (°C)": "37.3",
+    "Wind Speed (m/s)": "5.06",
+    "Humidity (%)": "69"
+  },
+  {
+    "Date": "2023-07-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "184",
+    "Temperature (°C)": "36.3",
+    "Wind Speed (m/s)": "2.08",
+    "Humidity (%)": "39"
+  },
+  {
+    "Date": "2023-07-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "172",
+    "Temperature (°C)": "10.1",
+    "Wind Speed (m/s)": "4.61",
+    "Humidity (%)": "24"
+  },
+  {
+    "Date": "2023-07-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "246",
+    "Temperature (°C)": "33.7",
+    "Wind Speed (m/s)": "5.58",
+    "Humidity (%)": "53"
+  },
+  {
+    "Date": "2023-07-15",
+    "City": "Dehradun",
+    "State": "Uttarakhand",
+    "AQI": "206",
+    "Temperature (°C)": "10.0",
+    "Wind Speed (m/s)": "3.29",
+    "Humidity (%)": "63"
+  },
+  {
+    "Date": "2023-07-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "127",
+    "Temperature (°C)": "37.5",
+    "Wind Speed (m/s)": "1.11",
+    "Humidity (%)": "82"
+  },
+  {
+    "Date": "2023-07-15",
+    "City": "Ahmedabad",
+    "State": "Gujarat",
+    "AQI": "97",
+    "Temperature (°C)": "10.5",
+    "Wind Speed (m/s)": "4.36",
+    "Humidity (%)": "75"
+  },
+  {
+    "Date": "2023-07-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "61",
+    "Temperature (°C)": "11.5",
+    "Wind Speed (m/s)": "5.32",
+    "Humidity (%)": "26"
+  },
+  {
+    "Date": "2023-07-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "115",
+    "Temperature (°C)": "11.0",
+    "Wind Speed (m/s)": "2.66",
+    "Humidity (%)": "69"
+  },
+  {
+    "Date": "2023-07-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "213",
+    "Temperature (°C)": "29.9",
+    "Wind Speed (m/s)": "6.62",
+    "Humidity (%)": "54"
+  },
+  {
+    "Date": "2023-07-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "123",
+    "Temperature (°C)": "29.2",
+    "Wind Speed (m/s)": "2.39",
+    "Humidity (%)": "45"
+  },
+  {
+    "Date": "2023-07-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "147",
+    "Temperature (°C)": "10.1",
+    "Wind Speed (m/s)": "5.43",
+    "Humidity (%)": "65"
+  },
+  {
+    "Date": "2023-07-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "77",
+    "Temperature (°C)": "11.4",
+    "Wind Speed (m/s)": "4.76",
+    "Humidity (%)": "61"
+  },
+  {
+    "Date": "2023-07-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "142",
+    "Temperature (°C)": "26.6",
+    "Wind Speed (m/s)": "3.37",
+    "Humidity (%)": "40"
+  },
+  {
+    "Date": "2023-07-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "146",
+    "Temperature (°C)": "17.2",
+    "Wind Speed (m/s)": "5.26",
+    "Humidity (%)": "77"
+  },
+  {
+    "Date": "2023-07-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "169",
+    "Temperature (°C)": "15.5",
+    "Wind Speed (m/s)": "3.38",
+    "Humidity (%)": "52"
+  },
+  {
+    "Date": "2023-07-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "93",
+    "Temperature (°C)": "26.8",
+    "Wind Speed (m/s)": "2.44",
+    "Humidity (%)": "79"
+  },
+  {
+    "Date": "2023-08-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "225",
+    "Temperature (°C)": "12.6",
+    "Wind Speed (m/s)": "4.41",
+    "Humidity (%)": "80"
+  },
+  {
+    "Date": "2023-08-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "68",
+    "Temperature (°C)": "33.7",
+    "Wind Speed (m/s)": "2.83",
+    "Humidity (%)": "46"
+  },
+  {
+    "Date": "2023-08-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "226",
+    "Temperature (°C)": "21.6",
+    "Wind Speed (m/s)": "6.14",
+    "Humidity (%)": "31"
+  },
+  {
+    "Date": "2023-08-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "246",
+    "Temperature (°C)": "32.4",
+    "Wind Speed (m/s)": "1.03",
+    "Humidity (%)": "56"
+  },
+  {
+    "Date": "2023-08-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "226",
+    "Temperature (°C)": "22.7",
+    "Wind Speed (m/s)": "0.55",
+    "Humidity (%)": "37"
+  },
+  {
+    "Date": "2023-08-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "58",
+    "Temperature (°C)": "33.0",
+    "Wind Speed (m/s)": "4.92",
+    "Humidity (%)": "24"
+  },
+  {
+    "Date": "2023-08-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "236",
+    "Temperature (°C)": "21.6",
+    "Wind Speed (m/s)": "0.84",
+    "Humidity (%)": "39"
+  },
+  {
+    "Date": "2023-08-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "153",
+    "Temperature (°C)": "41.4",
+    "Wind Speed (m/s)": "4.93",
+    "Humidity (%)": "53"
+  },
+  {
+    "Date": "2023-08-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "85",
+    "Temperature (°C)": "23.9",
+    "Wind Speed (m/s)": "5.11",
+    "Humidity (%)": "78"
+  },
+  {
+    "Date": "2023-08-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "151",
+    "Temperature (°C)": "41.5",
+    "Wind Speed (m/s)": "3.93",
+    "Humidity (%)": "60"
+  },
+  {
+    "Date": "2023-08-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "240",
+    "Temperature (°C)": "16.4",
+    "Wind Speed (m/s)": "1.81",
+    "Humidity (%)": "89"
+  },
+  {
+    "Date": "2023-08-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "66",
+    "Temperature (°C)": "30.3",
+    "Wind Speed (m/s)": "1.49",
+    "Humidity (%)": "31"
+  },
+  {
+    "Date": "2023-08-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "194",
+    "Temperature (°C)": "31.8",
+    "Wind Speed (m/s)": "6.26",
+    "Humidity (%)": "85"
+  },
+  {
+    "Date": "2023-08-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "176",
+    "Temperature (°C)": "41.3",
+    "Wind Speed (m/s)": "1.67",
+    "Humidity (%)": "44"
+  },
+  {
+    "Date": "2023-08-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "108",
+    "Temperature (°C)": "31.6",
+    "Wind Speed (m/s)": "5.98",
+    "Humidity (%)": "72"
+  },
+  {
+    "Date": "2023-08-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "236",
+    "Temperature (°C)": "40.6",
+    "Wind Speed (m/s)": "0.57",
+    "Humidity (%)": "37"
+  },
+  {
+    "Date": "2023-08-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "100",
+    "Temperature (°C)": "15.6",
+    "Wind Speed (m/s)": "5.63",
+    "Humidity (%)": "71"
+  },
+  {
+    "Date": "2023-08-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "247",
+    "Temperature (°C)": "27.7",
+    "Wind Speed (m/s)": "0.62",
+    "Humidity (%)": "20"
+  },
+  {
+    "Date": "2023-08-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "52",
+    "Temperature (°C)": "27.9",
+    "Wind Speed (m/s)": "0.66",
+    "Humidity (%)": "47"
+  },
+  {
+    "Date": "2023-08-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "196",
+    "Temperature (°C)": "21.9",
+    "Wind Speed (m/s)": "6.7",
+    "Humidity (%)": "35"
+  },
+  {
+    "Date": "2023-09-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "213",
+    "Temperature (°C)": "13.2",
+    "Wind Speed (m/s)": "5.81",
+    "Humidity (%)": "29"
+  },
+  {
+    "Date": "2023-09-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "157",
+    "Temperature (°C)": "23.0",
+    "Wind Speed (m/s)": "5.34",
+    "Humidity (%)": "52"
+  },
+  {
+    "Date": "2023-09-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "94",
+    "Temperature (°C)": "35.8",
+    "Wind Speed (m/s)": "5.86",
+    "Humidity (%)": "78"
+  },
+  {
+    "Date": "2023-09-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "81",
+    "Temperature (°C)": "22.6",
+    "Wind Speed (m/s)": "1.32",
+    "Humidity (%)": "56"
+  },
+  {
+    "Date": "2023-09-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "104",
+    "Temperature (°C)": "37.2",
+    "Wind Speed (m/s)": "3.49",
+    "Humidity (%)": "64"
+  },
+  {
+    "Date": "2023-09-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "86",
+    "Temperature (°C)": "24.6",
+    "Wind Speed (m/s)": "5.85",
+    "Humidity (%)": "58"
+  },
+  {
+    "Date": "2023-09-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "244",
+    "Temperature (°C)": "32.0",
+    "Wind Speed (m/s)": "1.97",
+    "Humidity (%)": "59"
+  },
+  {
+    "Date": "2023-09-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "54",
+    "Temperature (°C)": "31.1",
+    "Wind Speed (m/s)": "6.1",
+    "Humidity (%)": "37"
+  },
+  {
+    "Date": "2023-09-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "178",
+    "Temperature (°C)": "24.8",
+    "Wind Speed (m/s)": "1.43",
+    "Humidity (%)": "84"
+  },
+  {
+    "Date": "2023-09-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "232",
+    "Temperature (°C)": "28.0",
+    "Wind Speed (m/s)": "5.63",
+    "Humidity (%)": "69"
+  },
+  {
+    "Date": "2023-09-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "109",
+    "Temperature (°C)": "16.5",
+    "Wind Speed (m/s)": "4.72",
+    "Humidity (%)": "21"
+  },
+  {
+    "Date": "2023-09-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "215",
+    "Temperature (°C)": "10.5",
+    "Wind Speed (m/s)": "5.02",
+    "Humidity (%)": "29"
+  },
+  {
+    "Date": "2023-09-15",
+    "City": "Dehradun",
+    "State": "Uttarakhand",
+    "AQI": "53",
+    "Temperature (°C)": "29.8",
+    "Wind Speed (m/s)": "5.73",
+    "Humidity (%)": "28"
+  },
+  {
+    "Date": "2023-09-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "124",
+    "Temperature (°C)": "29.3",
+    "Wind Speed (m/s)": "5.38",
+    "Humidity (%)": "75"
+  },
+  {
+    "Date": "2023-09-15",
+    "City": "Vadodara",
+    "State": "Gujarat",
+    "AQI": "88",
+    "Temperature (°C)": "13.3",
+    "Wind Speed (m/s)": "6.79",
+    "Humidity (%)": "76"
+  },
+  {
+    "Date": "2023-09-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "135",
+    "Temperature (°C)": "41.3",
+    "Wind Speed (m/s)": "3.09",
+    "Humidity (%)": "67"
+  },
+  {
+    "Date": "2023-09-15",
+    "City": "Ahmedabad",
+    "State": "Gujarat",
+    "AQI": "96",
+    "Temperature (°C)": "37.2",
+    "Wind Speed (m/s)": "4.64",
+    "Humidity (%)": "43"
+  },
+  {
+    "Date": "2023-09-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "70",
+    "Temperature (°C)": "38.4",
+    "Wind Speed (m/s)": "1.89",
+    "Humidity (%)": "21"
+  },
+  {
+    "Date": "2023-09-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "206",
+    "Temperature (°C)": "22.9",
+    "Wind Speed (m/s)": "6.33",
+    "Humidity (%)": "22"
+  },
+  {
+    "Date": "2023-09-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "205",
+    "Temperature (°C)": "32.5",
+    "Wind Speed (m/s)": "6.13",
+    "Humidity (%)": "31"
+  },
+  {
+    "Date": "2023-10-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "238",
+    "Temperature (°C)": "21.0",
+    "Wind Speed (m/s)": "3.52",
+    "Humidity (%)": "35"
+  },
+  {
+    "Date": "2023-10-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "84",
+    "Temperature (°C)": "19.2",
+    "Wind Speed (m/s)": "5.24",
+    "Humidity (%)": "64"
+  },
+  {
+    "Date": "2023-10-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "130",
+    "Temperature (°C)": "10.2",
+    "Wind Speed (m/s)": "2.86",
+    "Humidity (%)": "23"
+  },
+  {
+    "Date": "2023-10-15",
+    "City": "Ahmedabad",
+    "State": "Gujarat",
+    "AQI": "92",
+    "Temperature (°C)": "36.6",
+    "Wind Speed (m/s)": "4.45",
+    "Humidity (%)": "71"
+  },
+  {
+    "Date": "2023-10-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "170",
+    "Temperature (°C)": "22.1",
+    "Wind Speed (m/s)": "6.19",
+    "Humidity (%)": "38"
+  },
+  {
+    "Date": "2023-10-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "41",
+    "Temperature (°C)": "22.4",
+    "Wind Speed (m/s)": "2.23",
+    "Humidity (%)": "29"
+  },
+  {
+    "Date": "2023-10-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "166",
+    "Temperature (°C)": "32.4",
+    "Wind Speed (m/s)": "3.52",
+    "Humidity (%)": "70"
+  },
+  {
+    "Date": "2023-10-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "61",
+    "Temperature (°C)": "18.4",
+    "Wind Speed (m/s)": "2.1",
+    "Humidity (%)": "38"
+  },
+  {
+    "Date": "2023-10-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "108",
+    "Temperature (°C)": "15.7",
+    "Wind Speed (m/s)": "0.86",
+    "Humidity (%)": "44"
+  },
+  {
+    "Date": "2023-10-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "62",
+    "Temperature (°C)": "11.5",
+    "Wind Speed (m/s)": "5.45",
+    "Humidity (%)": "37"
+  },
+  {
+    "Date": "2023-10-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "201",
+    "Temperature (°C)": "39.4",
+    "Wind Speed (m/s)": "3.23",
+    "Humidity (%)": "38"
+  },
+  {
+    "Date": "2023-10-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "204",
+    "Temperature (°C)": "16.1",
+    "Wind Speed (m/s)": "6.65",
+    "Humidity (%)": "25"
+  },
+  {
+    "Date": "2023-10-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "120",
+    "Temperature (°C)": "34.5",
+    "Wind Speed (m/s)": "2.77",
+    "Humidity (%)": "27"
+  },
+  {
+    "Date": "2023-10-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "160",
+    "Temperature (°C)": "14.3",
+    "Wind Speed (m/s)": "4.65",
+    "Humidity (%)": "45"
+  },
+  {
+    "Date": "2023-10-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "105",
+    "Temperature (°C)": "16.6",
+    "Wind Speed (m/s)": "3.97",
+    "Humidity (%)": "47"
+  },
+  {
+    "Date": "2023-10-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "97",
+    "Temperature (°C)": "24.1",
+    "Wind Speed (m/s)": "1.2",
+    "Humidity (%)": "31"
+  },
+  {
+    "Date": "2023-10-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "231",
+    "Temperature (°C)": "13.8",
+    "Wind Speed (m/s)": "6.83",
+    "Humidity (%)": "75"
+  },
+  {
+    "Date": "2023-10-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "248",
+    "Temperature (°C)": "17.3",
+    "Wind Speed (m/s)": "4.93",
+    "Humidity (%)": "28"
+  },
+  {
+    "Date": "2023-10-15",
+    "City": "Vadodara",
+    "State": "Gujarat",
+    "AQI": "190",
+    "Temperature (°C)": "31.3",
+    "Wind Speed (m/s)": "6.97",
+    "Humidity (%)": "44"
+  },
+  {
+    "Date": "2023-10-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "168",
+    "Temperature (°C)": "27.7",
+    "Wind Speed (m/s)": "4.89",
+    "Humidity (%)": "34"
+  },
+  {
+    "Date": "2023-11-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "236",
+    "Temperature (°C)": "33.3",
+    "Wind Speed (m/s)": "1.09",
+    "Humidity (%)": "31"
+  },
+  {
+    "Date": "2023-11-15",
+    "City": "Dehradun",
+    "State": "Uttarakhand",
+    "AQI": "195",
+    "Temperature (°C)": "33.2",
+    "Wind Speed (m/s)": "4.26",
+    "Humidity (%)": "86"
+  },
+  {
+    "Date": "2023-11-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "82",
+    "Temperature (°C)": "26.2",
+    "Wind Speed (m/s)": "1.54",
+    "Humidity (%)": "73"
+  },
+  {
+    "Date": "2023-11-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "45",
+    "Temperature (°C)": "28.1",
+    "Wind Speed (m/s)": "2.32",
+    "Humidity (%)": "25"
+  },
+  {
+    "Date": "2023-11-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "107",
+    "Temperature (°C)": "17.2",
+    "Wind Speed (m/s)": "4.36",
+    "Humidity (%)": "37"
+  },
+  {
+    "Date": "2023-11-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "177",
+    "Temperature (°C)": "41.3",
+    "Wind Speed (m/s)": "6.21",
+    "Humidity (%)": "35"
+  },
+  {
+    "Date": "2023-11-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "71",
+    "Temperature (°C)": "28.9",
+    "Wind Speed (m/s)": "5.51",
+    "Humidity (%)": "49"
+  },
+  {
+    "Date": "2023-11-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "56",
+    "Temperature (°C)": "12.1",
+    "Wind Speed (m/s)": "6.69",
+    "Humidity (%)": "49"
+  },
+  {
+    "Date": "2023-11-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "97",
+    "Temperature (°C)": "29.9",
+    "Wind Speed (m/s)": "0.98",
+    "Humidity (%)": "89"
+  },
+  {
+    "Date": "2023-11-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "145",
+    "Temperature (°C)": "33.4",
+    "Wind Speed (m/s)": "3.47",
+    "Humidity (%)": "52"
+  },
+  {
+    "Date": "2023-11-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "240",
+    "Temperature (°C)": "20.3",
+    "Wind Speed (m/s)": "6.9",
+    "Humidity (%)": "39"
+  },
+  {
+    "Date": "2023-11-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "219",
+    "Temperature (°C)": "19.8",
+    "Wind Speed (m/s)": "6.59",
+    "Humidity (%)": "43"
+  },
+  {
+    "Date": "2023-11-15",
+    "City": "Vadodara",
+    "State": "Gujarat",
+    "AQI": "136",
+    "Temperature (°C)": "35.6",
+    "Wind Speed (m/s)": "0.63",
+    "Humidity (%)": "54"
+  },
+  {
+    "Date": "2023-11-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "112",
+    "Temperature (°C)": "30.2",
+    "Wind Speed (m/s)": "1.63",
+    "Humidity (%)": "82"
+  },
+  {
+    "Date": "2023-11-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "46",
+    "Temperature (°C)": "10.8",
+    "Wind Speed (m/s)": "6.65",
+    "Humidity (%)": "33"
+  },
+  {
+    "Date": "2023-11-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "247",
+    "Temperature (°C)": "32.0",
+    "Wind Speed (m/s)": "6.61",
+    "Humidity (%)": "82"
+  },
+  {
+    "Date": "2023-11-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "87",
+    "Temperature (°C)": "25.2",
+    "Wind Speed (m/s)": "5.44",
+    "Humidity (%)": "39"
+  },
+  {
+    "Date": "2023-11-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "95",
+    "Temperature (°C)": "13.2",
+    "Wind Speed (m/s)": "3.74",
+    "Humidity (%)": "52"
+  },
+  {
+    "Date": "2023-11-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "104",
+    "Temperature (°C)": "34.9",
+    "Wind Speed (m/s)": "0.7",
+    "Humidity (%)": "26"
+  },
+  {
+    "Date": "2023-11-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "150",
+    "Temperature (°C)": "23.7",
+    "Wind Speed (m/s)": "5.12",
+    "Humidity (%)": "56"
+  },
+  {
+    "Date": "2023-12-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "172",
+    "Temperature (°C)": "18.1",
+    "Wind Speed (m/s)": "4.67",
+    "Humidity (%)": "69"
+  },
+  {
+    "Date": "2023-12-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "41",
+    "Temperature (°C)": "31.5",
+    "Wind Speed (m/s)": "2.19",
+    "Humidity (%)": "40"
+  },
+  {
+    "Date": "2023-12-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "46",
+    "Temperature (°C)": "34.5",
+    "Wind Speed (m/s)": "4.81",
+    "Humidity (%)": "83"
+  },
+  {
+    "Date": "2023-12-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "77",
+    "Temperature (°C)": "21.8",
+    "Wind Speed (m/s)": "1.18",
+    "Humidity (%)": "59"
+  },
+  {
+    "Date": "2023-12-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "50",
+    "Temperature (°C)": "27.7",
+    "Wind Speed (m/s)": "3.98",
+    "Humidity (%)": "53"
+  },
+  {
+    "Date": "2023-12-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "165",
+    "Temperature (°C)": "23.5",
+    "Wind Speed (m/s)": "6.92",
+    "Humidity (%)": "53"
+  },
+  {
+    "Date": "2023-12-15",
+    "City": "Ahmedabad",
+    "State": "Gujarat",
+    "AQI": "100",
+    "Temperature (°C)": "38.6",
+    "Wind Speed (m/s)": "4.79",
+    "Humidity (%)": "45"
+  },
+  {
+    "Date": "2023-12-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "92",
+    "Temperature (°C)": "35.5",
+    "Wind Speed (m/s)": "6.01",
+    "Humidity (%)": "44"
+  },
+  {
+    "Date": "2023-12-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "86",
+    "Temperature (°C)": "13.8",
+    "Wind Speed (m/s)": "3.43",
+    "Humidity (%)": "31"
+  },
+  {
+    "Date": "2023-12-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "106",
+    "Temperature (°C)": "32.9",
+    "Wind Speed (m/s)": "1.73",
+    "Humidity (%)": "75"
+  },
+  {
+    "Date": "2023-12-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "206",
+    "Temperature (°C)": "12.8",
+    "Wind Speed (m/s)": "6.22",
+    "Humidity (%)": "67"
+  },
+  {
+    "Date": "2023-12-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "228",
+    "Temperature (°C)": "32.6",
+    "Wind Speed (m/s)": "4.29",
+    "Humidity (%)": "78"
+  },
+  {
+    "Date": "2023-12-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "153",
+    "Temperature (°C)": "34.4",
+    "Wind Speed (m/s)": "3.25",
+    "Humidity (%)": "73"
+  },
+  {
+    "Date": "2023-12-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "187",
+    "Temperature (°C)": "21.2",
+    "Wind Speed (m/s)": "2.87",
+    "Humidity (%)": "77"
+  },
+  {
+    "Date": "2023-12-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "56",
+    "Temperature (°C)": "35.1",
+    "Wind Speed (m/s)": "2.1",
+    "Humidity (%)": "84"
+  },
+  {
+    "Date": "2023-12-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "77",
+    "Temperature (°C)": "34.1",
+    "Wind Speed (m/s)": "2.05",
+    "Humidity (%)": "36"
+  },
+  {
+    "Date": "2023-12-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "129",
+    "Temperature (°C)": "14.4",
+    "Wind Speed (m/s)": "6.1",
+    "Humidity (%)": "71"
+  },
+  {
+    "Date": "2023-12-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "80",
+    "Temperature (°C)": "13.5",
+    "Wind Speed (m/s)": "0.76",
+    "Humidity (%)": "86"
+  },
+  {
+    "Date": "2023-12-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "178",
+    "Temperature (°C)": "36.7",
+    "Wind Speed (m/s)": "6.09",
+    "Humidity (%)": "52"
+  },
+  {
+    "Date": "2023-12-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "130",
+    "Temperature (°C)": "18.3",
+    "Wind Speed (m/s)": "6.82",
+    "Humidity (%)": "54"
+  },
+  {
+    "Date": "2024-01-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "130",
+    "Temperature (°C)": "29.0",
+    "Wind Speed (m/s)": "4.1",
+    "Humidity (%)": "31"
+  },
+  {
+    "Date": "2024-01-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "225",
+    "Temperature (°C)": "40.3",
+    "Wind Speed (m/s)": "4.11",
+    "Humidity (%)": "34"
+  },
+  {
+    "Date": "2024-01-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "172",
+    "Temperature (°C)": "16.8",
+    "Wind Speed (m/s)": "5.62",
+    "Humidity (%)": "53"
+  },
+  {
+    "Date": "2024-01-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "112",
+    "Temperature (°C)": "11.4",
+    "Wind Speed (m/s)": "5.09",
+    "Humidity (%)": "42"
+  },
+  {
+    "Date": "2024-01-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "67",
+    "Temperature (°C)": "36.3",
+    "Wind Speed (m/s)": "5.4",
+    "Humidity (%)": "88"
+  },
+  {
+    "Date": "2024-01-15",
+    "City": "Vadodara",
+    "State": "Gujarat",
+    "AQI": "159",
+    "Temperature (°C)": "13.8",
+    "Wind Speed (m/s)": "3.15",
+    "Humidity (%)": "54"
+  },
+  {
+    "Date": "2024-01-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "57",
+    "Temperature (°C)": "21.8",
+    "Wind Speed (m/s)": "3.74",
+    "Humidity (%)": "43"
+  },
+  {
+    "Date": "2024-01-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "181",
+    "Temperature (°C)": "15.0",
+    "Wind Speed (m/s)": "4.53",
+    "Humidity (%)": "83"
+  },
+  {
+    "Date": "2024-01-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "238",
+    "Temperature (°C)": "36.3",
+    "Wind Speed (m/s)": "2.23",
+    "Humidity (%)": "81"
+  },
+  {
+    "Date": "2024-01-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "139",
+    "Temperature (°C)": "12.3",
+    "Wind Speed (m/s)": "4.38",
+    "Humidity (%)": "30"
+  },
+  {
+    "Date": "2024-01-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "216",
+    "Temperature (°C)": "17.4",
+    "Wind Speed (m/s)": "1.64",
+    "Humidity (%)": "36"
+  },
+  {
+    "Date": "2024-01-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "222",
+    "Temperature (°C)": "20.0",
+    "Wind Speed (m/s)": "1.23",
+    "Humidity (%)": "49"
+  },
+  {
+    "Date": "2024-01-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "73",
+    "Temperature (°C)": "41.7",
+    "Wind Speed (m/s)": "1.14",
+    "Humidity (%)": "82"
+  },
+  {
+    "Date": "2024-01-15",
+    "City": "Dehradun",
+    "State": "Uttarakhand",
+    "AQI": "105",
+    "Temperature (°C)": "41.6",
+    "Wind Speed (m/s)": "1.18",
+    "Humidity (%)": "84"
+  },
+  {
+    "Date": "2024-01-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "163",
+    "Temperature (°C)": "31.6",
+    "Wind Speed (m/s)": "2.97",
+    "Humidity (%)": "78"
+  },
+  {
+    "Date": "2024-01-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "139",
+    "Temperature (°C)": "17.2",
+    "Wind Speed (m/s)": "2.05",
+    "Humidity (%)": "36"
+  },
+  {
+    "Date": "2024-01-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "206",
+    "Temperature (°C)": "20.2",
+    "Wind Speed (m/s)": "6.43",
+    "Humidity (%)": "84"
+  },
+  {
+    "Date": "2024-01-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "51",
+    "Temperature (°C)": "40.8",
+    "Wind Speed (m/s)": "5.75",
+    "Humidity (%)": "23"
+  },
+  {
+    "Date": "2024-01-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "47",
+    "Temperature (°C)": "32.9",
+    "Wind Speed (m/s)": "2.88",
+    "Humidity (%)": "32"
+  },
+  {
+    "Date": "2024-01-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "191",
+    "Temperature (°C)": "33.1",
+    "Wind Speed (m/s)": "0.79",
+    "Humidity (%)": "53"
+  },
+  {
+    "Date": "2024-02-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "49",
+    "Temperature (°C)": "15.2",
+    "Wind Speed (m/s)": "4.27",
+    "Humidity (%)": "61"
+  },
+  {
+    "Date": "2024-02-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "233",
+    "Temperature (°C)": "31.9",
+    "Wind Speed (m/s)": "5.93",
+    "Humidity (%)": "57"
+  },
+  {
+    "Date": "2024-02-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "157",
+    "Temperature (°C)": "20.1",
+    "Wind Speed (m/s)": "5.94",
+    "Humidity (%)": "74"
+  },
+  {
+    "Date": "2024-02-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "94",
+    "Temperature (°C)": "40.6",
+    "Wind Speed (m/s)": "2.3",
+    "Humidity (%)": "62"
+  },
+  {
+    "Date": "2024-02-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "102",
+    "Temperature (°C)": "15.8",
+    "Wind Speed (m/s)": "6.53",
+    "Humidity (%)": "53"
+  },
+  {
+    "Date": "2024-02-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "187",
+    "Temperature (°C)": "32.8",
+    "Wind Speed (m/s)": "1.38",
+    "Humidity (%)": "65"
+  },
+  {
+    "Date": "2024-02-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "186",
+    "Temperature (°C)": "41.4",
+    "Wind Speed (m/s)": "3.2",
+    "Humidity (%)": "28"
+  },
+  {
+    "Date": "2024-02-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "237",
+    "Temperature (°C)": "28.0",
+    "Wind Speed (m/s)": "4.08",
+    "Humidity (%)": "42"
+  },
+  {
+    "Date": "2024-02-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "203",
+    "Temperature (°C)": "18.6",
+    "Wind Speed (m/s)": "6.64",
+    "Humidity (%)": "72"
+  },
+  {
+    "Date": "2024-02-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "162",
+    "Temperature (°C)": "39.9",
+    "Wind Speed (m/s)": "0.9",
+    "Humidity (%)": "30"
+  },
+  {
+    "Date": "2024-02-15",
+    "City": "Dehradun",
+    "State": "Uttarakhand",
+    "AQI": "91",
+    "Temperature (°C)": "14.0",
+    "Wind Speed (m/s)": "5.63",
+    "Humidity (%)": "36"
+  },
+  {
+    "Date": "2024-02-15",
+    "City": "Vadodara",
+    "State": "Gujarat",
+    "AQI": "92",
+    "Temperature (°C)": "39.9",
+    "Wind Speed (m/s)": "4.44",
+    "Humidity (%)": "43"
+  },
+  {
+    "Date": "2024-02-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "232",
+    "Temperature (°C)": "32.7",
+    "Wind Speed (m/s)": "5.03",
+    "Humidity (%)": "56"
+  },
+  {
+    "Date": "2024-02-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "183",
+    "Temperature (°C)": "36.9",
+    "Wind Speed (m/s)": "5.98",
+    "Humidity (%)": "55"
+  },
+  {
+    "Date": "2024-02-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "249",
+    "Temperature (°C)": "26.4",
+    "Wind Speed (m/s)": "6.49",
+    "Humidity (%)": "64"
+  },
+  {
+    "Date": "2024-02-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "146",
+    "Temperature (°C)": "23.9",
+    "Wind Speed (m/s)": "5.84",
+    "Humidity (%)": "58"
+  },
+  {
+    "Date": "2024-02-15",
+    "City": "Ahmedabad",
+    "State": "Gujarat",
+    "AQI": "159",
+    "Temperature (°C)": "34.6",
+    "Wind Speed (m/s)": "1.36",
+    "Humidity (%)": "46"
+  },
+  {
+    "Date": "2024-02-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "139",
+    "Temperature (°C)": "15.0",
+    "Wind Speed (m/s)": "3.79",
+    "Humidity (%)": "63"
+  },
+  {
+    "Date": "2024-02-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "76",
+    "Temperature (°C)": "29.1",
+    "Wind Speed (m/s)": "3.44",
+    "Humidity (%)": "34"
+  },
+  {
+    "Date": "2024-02-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "158",
+    "Temperature (°C)": "12.1",
+    "Wind Speed (m/s)": "6.05",
+    "Humidity (%)": "64"
+  },
+  {
+    "Date": "2024-03-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "209",
+    "Temperature (°C)": "34.9",
+    "Wind Speed (m/s)": "0.5",
+    "Humidity (%)": "77"
+  },
+  {
+    "Date": "2024-03-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "242",
+    "Temperature (°C)": "25.8",
+    "Wind Speed (m/s)": "6.95",
+    "Humidity (%)": "70"
+  },
+  {
+    "Date": "2024-03-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "58",
+    "Temperature (°C)": "22.1",
+    "Wind Speed (m/s)": "2.98",
+    "Humidity (%)": "36"
+  },
+  {
+    "Date": "2024-03-15",
+    "City": "Vadodara",
+    "State": "Gujarat",
+    "AQI": "146",
+    "Temperature (°C)": "37.9",
+    "Wind Speed (m/s)": "5.31",
+    "Humidity (%)": "33"
+  },
+  {
+    "Date": "2024-03-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "122",
+    "Temperature (°C)": "28.7",
+    "Wind Speed (m/s)": "3.15",
+    "Humidity (%)": "80"
+  },
+  {
+    "Date": "2024-03-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "83",
+    "Temperature (°C)": "39.3",
+    "Wind Speed (m/s)": "0.75",
+    "Humidity (%)": "20"
+  },
+  {
+    "Date": "2024-03-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "230",
+    "Temperature (°C)": "11.9",
+    "Wind Speed (m/s)": "6.64",
+    "Humidity (%)": "81"
+  },
+  {
+    "Date": "2024-03-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "163",
+    "Temperature (°C)": "10.8",
+    "Wind Speed (m/s)": "3.98",
+    "Humidity (%)": "21"
+  },
+  {
+    "Date": "2024-03-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "234",
+    "Temperature (°C)": "16.4",
+    "Wind Speed (m/s)": "2.13",
+    "Humidity (%)": "64"
+  },
+  {
+    "Date": "2024-03-15",
+    "City": "Dehradun",
+    "State": "Uttarakhand",
+    "AQI": "178",
+    "Temperature (°C)": "18.3",
+    "Wind Speed (m/s)": "4.46",
+    "Humidity (%)": "76"
+  },
+  {
+    "Date": "2024-03-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "43",
+    "Temperature (°C)": "19.6",
+    "Wind Speed (m/s)": "3.6",
+    "Humidity (%)": "64"
+  },
+  {
+    "Date": "2024-03-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "107",
+    "Temperature (°C)": "21.3",
+    "Wind Speed (m/s)": "5.26",
+    "Humidity (%)": "74"
+  },
+  {
+    "Date": "2024-03-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "105",
+    "Temperature (°C)": "35.5",
+    "Wind Speed (m/s)": "5.54",
+    "Humidity (%)": "40"
+  },
+  {
+    "Date": "2024-03-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "110",
+    "Temperature (°C)": "32.9",
+    "Wind Speed (m/s)": "3.74",
+    "Humidity (%)": "25"
+  },
+  {
+    "Date": "2024-03-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "63",
+    "Temperature (°C)": "19.9",
+    "Wind Speed (m/s)": "0.69",
+    "Humidity (%)": "83"
+  },
+  {
+    "Date": "2024-03-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "202",
+    "Temperature (°C)": "15.8",
+    "Wind Speed (m/s)": "5.19",
+    "Humidity (%)": "51"
+  },
+  {
+    "Date": "2024-03-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "247",
+    "Temperature (°C)": "19.9",
+    "Wind Speed (m/s)": "3.38",
+    "Humidity (%)": "32"
+  },
+  {
+    "Date": "2024-03-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "76",
+    "Temperature (°C)": "14.1",
+    "Wind Speed (m/s)": "6.07",
+    "Humidity (%)": "81"
+  },
+  {
+    "Date": "2024-03-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "228",
+    "Temperature (°C)": "35.3",
+    "Wind Speed (m/s)": "6.04",
+    "Humidity (%)": "24"
+  },
+  {
+    "Date": "2024-03-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "195",
+    "Temperature (°C)": "36.1",
+    "Wind Speed (m/s)": "1.02",
+    "Humidity (%)": "46"
+  },
+  {
+    "Date": "2024-04-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "125",
+    "Temperature (°C)": "33.1",
+    "Wind Speed (m/s)": "6.19",
+    "Humidity (%)": "77"
+  },
+  {
+    "Date": "2024-04-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "181",
+    "Temperature (°C)": "27.3",
+    "Wind Speed (m/s)": "3.64",
+    "Humidity (%)": "56"
+  },
+  {
+    "Date": "2024-04-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "246",
+    "Temperature (°C)": "34.2",
+    "Wind Speed (m/s)": "3.26",
+    "Humidity (%)": "27"
+  },
+  {
+    "Date": "2024-04-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "51",
+    "Temperature (°C)": "25.4",
+    "Wind Speed (m/s)": "3.13",
+    "Humidity (%)": "40"
+  },
+  {
+    "Date": "2024-04-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "45",
+    "Temperature (°C)": "15.9",
+    "Wind Speed (m/s)": "6.73",
+    "Humidity (%)": "29"
+  },
+  {
+    "Date": "2024-04-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "144",
+    "Temperature (°C)": "28.4",
+    "Wind Speed (m/s)": "1.4",
+    "Humidity (%)": "90"
+  },
+  {
+    "Date": "2024-04-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "116",
+    "Temperature (°C)": "12.1",
+    "Wind Speed (m/s)": "1.71",
+    "Humidity (%)": "79"
+  },
+  {
+    "Date": "2024-04-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "169",
+    "Temperature (°C)": "19.5",
+    "Wind Speed (m/s)": "2.17",
+    "Humidity (%)": "25"
+  },
+  {
+    "Date": "2024-04-15",
+    "City": "Ahmedabad",
+    "State": "Gujarat",
+    "AQI": "209",
+    "Temperature (°C)": "19.4",
+    "Wind Speed (m/s)": "3.76",
+    "Humidity (%)": "62"
+  },
+  {
+    "Date": "2024-04-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "149",
+    "Temperature (°C)": "11.1",
+    "Wind Speed (m/s)": "3.35",
+    "Humidity (%)": "27"
+  },
+  {
+    "Date": "2024-04-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "247",
+    "Temperature (°C)": "27.3",
+    "Wind Speed (m/s)": "3.13",
+    "Humidity (%)": "46"
+  },
+  {
+    "Date": "2024-04-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "65",
+    "Temperature (°C)": "26.7",
+    "Wind Speed (m/s)": "2.46",
+    "Humidity (%)": "56"
+  },
+  {
+    "Date": "2024-04-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "201",
+    "Temperature (°C)": "27.1",
+    "Wind Speed (m/s)": "2.94",
+    "Humidity (%)": "34"
+  },
+  {
+    "Date": "2024-04-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "96",
+    "Temperature (°C)": "11.8",
+    "Wind Speed (m/s)": "2.12",
+    "Humidity (%)": "40"
+  },
+  {
+    "Date": "2024-04-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "152",
+    "Temperature (°C)": "38.4",
+    "Wind Speed (m/s)": "0.54",
+    "Humidity (%)": "27"
+  },
+  {
+    "Date": "2024-04-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "210",
+    "Temperature (°C)": "24.5",
+    "Wind Speed (m/s)": "4.54",
+    "Humidity (%)": "38"
+  },
+  {
+    "Date": "2024-04-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "98",
+    "Temperature (°C)": "33.2",
+    "Wind Speed (m/s)": "1.77",
+    "Humidity (%)": "67"
+  },
+  {
+    "Date": "2024-04-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "195",
+    "Temperature (°C)": "20.4",
+    "Wind Speed (m/s)": "6.53",
+    "Humidity (%)": "24"
+  },
+  {
+    "Date": "2024-04-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "194",
+    "Temperature (°C)": "22.9",
+    "Wind Speed (m/s)": "1.05",
+    "Humidity (%)": "31"
+  },
+  {
+    "Date": "2024-04-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "163",
+    "Temperature (°C)": "29.6",
+    "Wind Speed (m/s)": "6.08",
+    "Humidity (%)": "90"
+  },
+  {
+    "Date": "2024-05-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "69",
+    "Temperature (°C)": "20.3",
+    "Wind Speed (m/s)": "5.92",
+    "Humidity (%)": "38"
+  },
+  {
+    "Date": "2024-05-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "172",
+    "Temperature (°C)": "27.4",
+    "Wind Speed (m/s)": "1.82",
+    "Humidity (%)": "72"
+  },
+  {
+    "Date": "2024-05-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "249",
+    "Temperature (°C)": "21.4",
+    "Wind Speed (m/s)": "5.5",
+    "Humidity (%)": "57"
+  },
+  {
+    "Date": "2024-05-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "76",
+    "Temperature (°C)": "15.4",
+    "Wind Speed (m/s)": "6.21",
+    "Humidity (%)": "74"
+  },
+  {
+    "Date": "2024-05-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "230",
+    "Temperature (°C)": "20.1",
+    "Wind Speed (m/s)": "6.19",
+    "Humidity (%)": "68"
+  },
+  {
+    "Date": "2024-05-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "95",
+    "Temperature (°C)": "25.2",
+    "Wind Speed (m/s)": "1.7",
+    "Humidity (%)": "34"
+  },
+  {
+    "Date": "2024-05-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "44",
+    "Temperature (°C)": "29.0",
+    "Wind Speed (m/s)": "1.97",
+    "Humidity (%)": "47"
+  },
+  {
+    "Date": "2024-05-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "51",
+    "Temperature (°C)": "15.1",
+    "Wind Speed (m/s)": "2.13",
+    "Humidity (%)": "34"
+  },
+  {
+    "Date": "2024-05-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "213",
+    "Temperature (°C)": "33.5",
+    "Wind Speed (m/s)": "0.5",
+    "Humidity (%)": "34"
+  },
+  {
+    "Date": "2024-05-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "223",
+    "Temperature (°C)": "17.4",
+    "Wind Speed (m/s)": "1.81",
+    "Humidity (%)": "55"
+  },
+  {
+    "Date": "2024-05-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "51",
+    "Temperature (°C)": "14.1",
+    "Wind Speed (m/s)": "5.81",
+    "Humidity (%)": "27"
+  },
+  {
+    "Date": "2024-05-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "166",
+    "Temperature (°C)": "29.9",
+    "Wind Speed (m/s)": "4.43",
+    "Humidity (%)": "72"
+  },
+  {
+    "Date": "2024-05-15",
+    "City": "Dehradun",
+    "State": "Uttarakhand",
+    "AQI": "104",
+    "Temperature (°C)": "11.4",
+    "Wind Speed (m/s)": "5.76",
+    "Humidity (%)": "78"
+  },
+  {
+    "Date": "2024-05-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "227",
+    "Temperature (°C)": "38.3",
+    "Wind Speed (m/s)": "5.94",
+    "Humidity (%)": "54"
+  },
+  {
+    "Date": "2024-05-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "161",
+    "Temperature (°C)": "39.9",
+    "Wind Speed (m/s)": "1.56",
+    "Humidity (%)": "90"
+  },
+  {
+    "Date": "2024-05-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "231",
+    "Temperature (°C)": "15.3",
+    "Wind Speed (m/s)": "4.67",
+    "Humidity (%)": "48"
+  },
+  {
+    "Date": "2024-05-15",
+    "City": "Vadodara",
+    "State": "Gujarat",
+    "AQI": "111",
+    "Temperature (°C)": "26.0",
+    "Wind Speed (m/s)": "0.52",
+    "Humidity (%)": "25"
+  },
+  {
+    "Date": "2024-05-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "212",
+    "Temperature (°C)": "29.3",
+    "Wind Speed (m/s)": "5.74",
+    "Humidity (%)": "74"
+  },
+  {
+    "Date": "2024-05-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "115",
+    "Temperature (°C)": "33.6",
+    "Wind Speed (m/s)": "3.95",
+    "Humidity (%)": "64"
+  },
+  {
+    "Date": "2024-05-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "52",
+    "Temperature (°C)": "29.5",
+    "Wind Speed (m/s)": "6.23",
+    "Humidity (%)": "29"
+  },
+  {
+    "Date": "2024-06-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "98",
+    "Temperature (°C)": "31.2",
+    "Wind Speed (m/s)": "2.81",
+    "Humidity (%)": "42"
+  },
+  {
+    "Date": "2024-06-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "86",
+    "Temperature (°C)": "29.5",
+    "Wind Speed (m/s)": "6.3",
+    "Humidity (%)": "61"
+  },
+  {
+    "Date": "2024-06-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "207",
+    "Temperature (°C)": "36.5",
+    "Wind Speed (m/s)": "1.63",
+    "Humidity (%)": "41"
+  },
+  {
+    "Date": "2024-06-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "144",
+    "Temperature (°C)": "10.9",
+    "Wind Speed (m/s)": "2.38",
+    "Humidity (%)": "78"
+  },
+  {
+    "Date": "2024-06-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "196",
+    "Temperature (°C)": "16.2",
+    "Wind Speed (m/s)": "4.22",
+    "Humidity (%)": "72"
+  },
+  {
+    "Date": "2024-06-15",
+    "City": "Dehradun",
+    "State": "Uttarakhand",
+    "AQI": "72",
+    "Temperature (°C)": "26.5",
+    "Wind Speed (m/s)": "3.82",
+    "Humidity (%)": "75"
+  },
+  {
+    "Date": "2024-06-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "113",
+    "Temperature (°C)": "27.4",
+    "Wind Speed (m/s)": "6.33",
+    "Humidity (%)": "86"
+  },
+  {
+    "Date": "2024-06-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "84",
+    "Temperature (°C)": "10.3",
+    "Wind Speed (m/s)": "4.41",
+    "Humidity (%)": "70"
+  },
+  {
+    "Date": "2024-06-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "197",
+    "Temperature (°C)": "40.9",
+    "Wind Speed (m/s)": "5.79",
+    "Humidity (%)": "44"
+  },
+  {
+    "Date": "2024-06-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "155",
+    "Temperature (°C)": "14.6",
+    "Wind Speed (m/s)": "2.02",
+    "Humidity (%)": "44"
+  },
+  {
+    "Date": "2024-06-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "69",
+    "Temperature (°C)": "18.9",
+    "Wind Speed (m/s)": "4.05",
+    "Humidity (%)": "44"
+  },
+  {
+    "Date": "2024-06-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "143",
+    "Temperature (°C)": "11.8",
+    "Wind Speed (m/s)": "2.86",
+    "Humidity (%)": "65"
+  },
+  {
+    "Date": "2024-06-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "165",
+    "Temperature (°C)": "27.9",
+    "Wind Speed (m/s)": "2.59",
+    "Humidity (%)": "42"
+  },
+  {
+    "Date": "2024-06-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "58",
+    "Temperature (°C)": "25.0",
+    "Wind Speed (m/s)": "2.18",
+    "Humidity (%)": "36"
+  },
+  {
+    "Date": "2024-06-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "213",
+    "Temperature (°C)": "10.4",
+    "Wind Speed (m/s)": "4.93",
+    "Humidity (%)": "60"
+  },
+  {
+    "Date": "2024-06-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "188",
+    "Temperature (°C)": "41.2",
+    "Wind Speed (m/s)": "4.74",
+    "Humidity (%)": "29"
+  },
+  {
+    "Date": "2024-06-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "78",
+    "Temperature (°C)": "26.2",
+    "Wind Speed (m/s)": "3.5",
+    "Humidity (%)": "88"
+  },
+  {
+    "Date": "2024-06-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "238",
+    "Temperature (°C)": "26.1",
+    "Wind Speed (m/s)": "3.48",
+    "Humidity (%)": "86"
+  },
+  {
+    "Date": "2024-06-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "211",
+    "Temperature (°C)": "31.9",
+    "Wind Speed (m/s)": "5.19",
+    "Humidity (%)": "55"
+  },
+  {
+    "Date": "2024-06-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "64",
+    "Temperature (°C)": "14.9",
+    "Wind Speed (m/s)": "5.22",
+    "Humidity (%)": "36"
+  },
+  {
+    "Date": "2024-07-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "236",
+    "Temperature (°C)": "19.0",
+    "Wind Speed (m/s)": "7.0",
+    "Humidity (%)": "45"
+  },
+  {
+    "Date": "2024-07-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "199",
+    "Temperature (°C)": "25.7",
+    "Wind Speed (m/s)": "1.83",
+    "Humidity (%)": "56"
+  },
+  {
+    "Date": "2024-07-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "137",
+    "Temperature (°C)": "23.4",
+    "Wind Speed (m/s)": "5.56",
+    "Humidity (%)": "76"
+  },
+  {
+    "Date": "2024-07-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "166",
+    "Temperature (°C)": "24.2",
+    "Wind Speed (m/s)": "2.56",
+    "Humidity (%)": "65"
+  },
+  {
+    "Date": "2024-07-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "46",
+    "Temperature (°C)": "16.9",
+    "Wind Speed (m/s)": "5.75",
+    "Humidity (%)": "24"
+  },
+  {
+    "Date": "2024-07-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "206",
+    "Temperature (°C)": "21.6",
+    "Wind Speed (m/s)": "2.22",
+    "Humidity (%)": "47"
+  },
+  {
+    "Date": "2024-07-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "208",
+    "Temperature (°C)": "36.8",
+    "Wind Speed (m/s)": "2.14",
+    "Humidity (%)": "84"
+  },
+  {
+    "Date": "2024-07-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "246",
+    "Temperature (°C)": "27.9",
+    "Wind Speed (m/s)": "4.16",
+    "Humidity (%)": "33"
+  },
+  {
+    "Date": "2024-07-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "168",
+    "Temperature (°C)": "22.7",
+    "Wind Speed (m/s)": "2.17",
+    "Humidity (%)": "39"
+  },
+  {
+    "Date": "2024-07-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "130",
+    "Temperature (°C)": "34.6",
+    "Wind Speed (m/s)": "2.03",
+    "Humidity (%)": "29"
+  },
+  {
+    "Date": "2024-07-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "42",
+    "Temperature (°C)": "30.9",
+    "Wind Speed (m/s)": "1.19",
+    "Humidity (%)": "70"
+  },
+  {
+    "Date": "2024-07-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "201",
+    "Temperature (°C)": "28.0",
+    "Wind Speed (m/s)": "3.55",
+    "Humidity (%)": "67"
+  },
+  {
+    "Date": "2024-07-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "110",
+    "Temperature (°C)": "16.8",
+    "Wind Speed (m/s)": "1.54",
+    "Humidity (%)": "41"
+  },
+  {
+    "Date": "2024-07-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "241",
+    "Temperature (°C)": "40.5",
+    "Wind Speed (m/s)": "2.73",
+    "Humidity (%)": "33"
+  },
+  {
+    "Date": "2024-07-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "145",
+    "Temperature (°C)": "13.2",
+    "Wind Speed (m/s)": "2.46",
+    "Humidity (%)": "80"
+  },
+  {
+    "Date": "2024-07-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "212",
+    "Temperature (°C)": "41.4",
+    "Wind Speed (m/s)": "3.65",
+    "Humidity (%)": "49"
+  },
+  {
+    "Date": "2024-07-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "195",
+    "Temperature (°C)": "15.7",
+    "Wind Speed (m/s)": "2.87",
+    "Humidity (%)": "82"
+  },
+  {
+    "Date": "2024-07-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "96",
+    "Temperature (°C)": "40.5",
+    "Wind Speed (m/s)": "6.92",
+    "Humidity (%)": "48"
+  },
+  {
+    "Date": "2024-07-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "51",
+    "Temperature (°C)": "22.3",
+    "Wind Speed (m/s)": "2.55",
+    "Humidity (%)": "22"
+  },
+  {
+    "Date": "2024-07-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "213",
+    "Temperature (°C)": "23.2",
+    "Wind Speed (m/s)": "3.13",
+    "Humidity (%)": "70"
+  },
+  {
+    "Date": "2024-08-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "75",
+    "Temperature (°C)": "10.5",
+    "Wind Speed (m/s)": "1.19",
+    "Humidity (%)": "56"
+  },
+  {
+    "Date": "2024-08-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "250",
+    "Temperature (°C)": "23.9",
+    "Wind Speed (m/s)": "5.8",
+    "Humidity (%)": "20"
+  },
+  {
+    "Date": "2024-08-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "75",
+    "Temperature (°C)": "28.7",
+    "Wind Speed (m/s)": "0.8",
+    "Humidity (%)": "54"
+  },
+  {
+    "Date": "2024-08-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "214",
+    "Temperature (°C)": "16.8",
+    "Wind Speed (m/s)": "2.96",
+    "Humidity (%)": "81"
+  },
+  {
+    "Date": "2024-08-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "228",
+    "Temperature (°C)": "33.0",
+    "Wind Speed (m/s)": "5.02",
+    "Humidity (%)": "52"
+  },
+  {
+    "Date": "2024-08-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "226",
+    "Temperature (°C)": "13.7",
+    "Wind Speed (m/s)": "4.28",
+    "Humidity (%)": "60"
+  },
+  {
+    "Date": "2024-08-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "151",
+    "Temperature (°C)": "31.9",
+    "Wind Speed (m/s)": "4.22",
+    "Humidity (%)": "32"
+  },
+  {
+    "Date": "2024-08-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "153",
+    "Temperature (°C)": "21.1",
+    "Wind Speed (m/s)": "6.29",
+    "Humidity (%)": "58"
+  },
+  {
+    "Date": "2024-08-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "207",
+    "Temperature (°C)": "28.7",
+    "Wind Speed (m/s)": "2.97",
+    "Humidity (%)": "62"
+  },
+  {
+    "Date": "2024-08-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "152",
+    "Temperature (°C)": "19.8",
+    "Wind Speed (m/s)": "1.27",
+    "Humidity (%)": "80"
+  },
+  {
+    "Date": "2024-08-15",
+    "City": "Dehradun",
+    "State": "Uttarakhand",
+    "AQI": "58",
+    "Temperature (°C)": "18.7",
+    "Wind Speed (m/s)": "6.64",
+    "Humidity (%)": "57"
+  },
+  {
+    "Date": "2024-08-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "158",
+    "Temperature (°C)": "41.6",
+    "Wind Speed (m/s)": "2.39",
+    "Humidity (%)": "75"
+  },
+  {
+    "Date": "2024-08-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "51",
+    "Temperature (°C)": "13.4",
+    "Wind Speed (m/s)": "5.68",
+    "Humidity (%)": "37"
+  },
+  {
+    "Date": "2024-08-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "50",
+    "Temperature (°C)": "37.6",
+    "Wind Speed (m/s)": "1.09",
+    "Humidity (%)": "73"
+  },
+  {
+    "Date": "2024-08-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "198",
+    "Temperature (°C)": "24.2",
+    "Wind Speed (m/s)": "3.86",
+    "Humidity (%)": "34"
+  },
+  {
+    "Date": "2024-08-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "83",
+    "Temperature (°C)": "13.5",
+    "Wind Speed (m/s)": "1.45",
+    "Humidity (%)": "39"
+  },
+  {
+    "Date": "2024-08-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "138",
+    "Temperature (°C)": "14.2",
+    "Wind Speed (m/s)": "3.66",
+    "Humidity (%)": "54"
+  },
+  {
+    "Date": "2024-08-15",
+    "City": "Ahmedabad",
+    "State": "Gujarat",
+    "AQI": "126",
+    "Temperature (°C)": "39.9",
+    "Wind Speed (m/s)": "3.4",
+    "Humidity (%)": "21"
+  },
+  {
+    "Date": "2024-08-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "239",
+    "Temperature (°C)": "33.4",
+    "Wind Speed (m/s)": "4.44",
+    "Humidity (%)": "40"
+  },
+  {
+    "Date": "2024-08-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "116",
+    "Temperature (°C)": "30.7",
+    "Wind Speed (m/s)": "0.91",
+    "Humidity (%)": "54"
+  },
+  {
+    "Date": "2024-09-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "209",
+    "Temperature (°C)": "12.2",
+    "Wind Speed (m/s)": "5.34",
+    "Humidity (%)": "58"
+  },
+  {
+    "Date": "2024-09-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "224",
+    "Temperature (°C)": "36.3",
+    "Wind Speed (m/s)": "2.25",
+    "Humidity (%)": "64"
+  },
+  {
+    "Date": "2024-09-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "222",
+    "Temperature (°C)": "11.3",
+    "Wind Speed (m/s)": "5.34",
+    "Humidity (%)": "49"
+  },
+  {
+    "Date": "2024-09-15",
+    "City": "Vadodara",
+    "State": "Gujarat",
+    "AQI": "171",
+    "Temperature (°C)": "25.4",
+    "Wind Speed (m/s)": "1.46",
+    "Humidity (%)": "68"
+  },
+  {
+    "Date": "2024-09-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "84",
+    "Temperature (°C)": "20.4",
+    "Wind Speed (m/s)": "0.91",
+    "Humidity (%)": "46"
+  },
+  {
+    "Date": "2024-09-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "220",
+    "Temperature (°C)": "24.8",
+    "Wind Speed (m/s)": "4.47",
+    "Humidity (%)": "71"
+  },
+  {
+    "Date": "2024-09-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "150",
+    "Temperature (°C)": "39.6",
+    "Wind Speed (m/s)": "2.11",
+    "Humidity (%)": "71"
+  },
+  {
+    "Date": "2024-09-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "148",
+    "Temperature (°C)": "28.5",
+    "Wind Speed (m/s)": "6.12",
+    "Humidity (%)": "62"
+  },
+  {
+    "Date": "2024-09-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "212",
+    "Temperature (°C)": "11.0",
+    "Wind Speed (m/s)": "1.09",
+    "Humidity (%)": "78"
+  },
+  {
+    "Date": "2024-09-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "55",
+    "Temperature (°C)": "18.4",
+    "Wind Speed (m/s)": "6.7",
+    "Humidity (%)": "85"
+  },
+  {
+    "Date": "2024-09-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "83",
+    "Temperature (°C)": "36.6",
+    "Wind Speed (m/s)": "2.17",
+    "Humidity (%)": "58"
+  },
+  {
+    "Date": "2024-09-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "77",
+    "Temperature (°C)": "30.8",
+    "Wind Speed (m/s)": "4.21",
+    "Humidity (%)": "27"
+  },
+  {
+    "Date": "2024-09-15",
+    "City": "Ahmedabad",
+    "State": "Gujarat",
+    "AQI": "153",
+    "Temperature (°C)": "18.7",
+    "Wind Speed (m/s)": "1.51",
+    "Humidity (%)": "49"
+  },
+  {
+    "Date": "2024-09-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "214",
+    "Temperature (°C)": "14.1",
+    "Wind Speed (m/s)": "2.92",
+    "Humidity (%)": "33"
+  },
+  {
+    "Date": "2024-09-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "166",
+    "Temperature (°C)": "23.1",
+    "Wind Speed (m/s)": "6.93",
+    "Humidity (%)": "45"
+  },
+  {
+    "Date": "2024-09-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "110",
+    "Temperature (°C)": "15.2",
+    "Wind Speed (m/s)": "1.0",
+    "Humidity (%)": "34"
+  },
+  {
+    "Date": "2024-09-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "127",
+    "Temperature (°C)": "10.7",
+    "Wind Speed (m/s)": "5.31",
+    "Humidity (%)": "33"
+  },
+  {
+    "Date": "2024-09-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "55",
+    "Temperature (°C)": "32.1",
+    "Wind Speed (m/s)": "5.15",
+    "Humidity (%)": "76"
+  },
+  {
+    "Date": "2024-09-15",
+    "City": "Dehradun",
+    "State": "Uttarakhand",
+    "AQI": "96",
+    "Temperature (°C)": "13.3",
+    "Wind Speed (m/s)": "2.03",
+    "Humidity (%)": "52"
+  },
+  {
+    "Date": "2024-09-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "164",
+    "Temperature (°C)": "17.4",
+    "Wind Speed (m/s)": "3.88",
+    "Humidity (%)": "89"
+  },
+  {
+    "Date": "2024-10-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "115",
+    "Temperature (°C)": "27.2",
+    "Wind Speed (m/s)": "2.41",
+    "Humidity (%)": "38"
+  },
+  {
+    "Date": "2024-10-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "141",
+    "Temperature (°C)": "16.7",
+    "Wind Speed (m/s)": "4.56",
+    "Humidity (%)": "53"
+  },
+  {
+    "Date": "2024-10-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "204",
+    "Temperature (°C)": "24.4",
+    "Wind Speed (m/s)": "6.79",
+    "Humidity (%)": "88"
+  },
+  {
+    "Date": "2024-10-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "205",
+    "Temperature (°C)": "32.4",
+    "Wind Speed (m/s)": "6.64",
+    "Humidity (%)": "31"
+  },
+  {
+    "Date": "2024-10-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "83",
+    "Temperature (°C)": "13.0",
+    "Wind Speed (m/s)": "1.16",
+    "Humidity (%)": "76"
+  },
+  {
+    "Date": "2024-10-15",
+    "City": "Vadodara",
+    "State": "Gujarat",
+    "AQI": "92",
+    "Temperature (°C)": "10.1",
+    "Wind Speed (m/s)": "3.43",
+    "Humidity (%)": "23"
+  },
+  {
+    "Date": "2024-10-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "213",
+    "Temperature (°C)": "11.3",
+    "Wind Speed (m/s)": "1.33",
+    "Humidity (%)": "71"
+  },
+  {
+    "Date": "2024-10-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "184",
+    "Temperature (°C)": "18.8",
+    "Wind Speed (m/s)": "5.32",
+    "Humidity (%)": "64"
+  },
+  {
+    "Date": "2024-10-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "172",
+    "Temperature (°C)": "41.0",
+    "Wind Speed (m/s)": "3.26",
+    "Humidity (%)": "33"
+  },
+  {
+    "Date": "2024-10-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "110",
+    "Temperature (°C)": "12.8",
+    "Wind Speed (m/s)": "0.66",
+    "Humidity (%)": "44"
+  },
+  {
+    "Date": "2024-10-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "133",
+    "Temperature (°C)": "15.1",
+    "Wind Speed (m/s)": "3.72",
+    "Humidity (%)": "57"
+  },
+  {
+    "Date": "2024-10-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "160",
+    "Temperature (°C)": "16.1",
+    "Wind Speed (m/s)": "3.97",
+    "Humidity (%)": "52"
+  },
+  {
+    "Date": "2024-10-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "249",
+    "Temperature (°C)": "15.4",
+    "Wind Speed (m/s)": "4.6",
+    "Humidity (%)": "68"
+  },
+  {
+    "Date": "2024-10-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "211",
+    "Temperature (°C)": "15.0",
+    "Wind Speed (m/s)": "5.61",
+    "Humidity (%)": "57"
+  },
+  {
+    "Date": "2024-10-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "111",
+    "Temperature (°C)": "31.1",
+    "Wind Speed (m/s)": "5.82",
+    "Humidity (%)": "62"
+  },
+  {
+    "Date": "2024-10-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "66",
+    "Temperature (°C)": "41.5",
+    "Wind Speed (m/s)": "2.75",
+    "Humidity (%)": "82"
+  },
+  {
+    "Date": "2024-10-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "216",
+    "Temperature (°C)": "17.7",
+    "Wind Speed (m/s)": "2.25",
+    "Humidity (%)": "58"
+  },
+  {
+    "Date": "2024-10-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "215",
+    "Temperature (°C)": "23.8",
+    "Wind Speed (m/s)": "5.24",
+    "Humidity (%)": "62"
+  },
+  {
+    "Date": "2024-10-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "230",
+    "Temperature (°C)": "31.8",
+    "Wind Speed (m/s)": "6.29",
+    "Humidity (%)": "20"
+  },
+  {
+    "Date": "2024-10-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "123",
+    "Temperature (°C)": "11.6",
+    "Wind Speed (m/s)": "2.07",
+    "Humidity (%)": "82"
+  },
+  {
+    "Date": "2024-11-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "144",
+    "Temperature (°C)": "27.3",
+    "Wind Speed (m/s)": "4.19",
+    "Humidity (%)": "50"
+  },
+  {
+    "Date": "2024-11-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "183",
+    "Temperature (°C)": "35.2",
+    "Wind Speed (m/s)": "6.66",
+    "Humidity (%)": "63"
+  },
+  {
+    "Date": "2024-11-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "140",
+    "Temperature (°C)": "21.1",
+    "Wind Speed (m/s)": "3.54",
+    "Humidity (%)": "78"
+  },
+  {
+    "Date": "2024-11-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "235",
+    "Temperature (°C)": "23.7",
+    "Wind Speed (m/s)": "1.61",
+    "Humidity (%)": "56"
+  },
+  {
+    "Date": "2024-11-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "181",
+    "Temperature (°C)": "10.8",
+    "Wind Speed (m/s)": "3.28",
+    "Humidity (%)": "77"
+  },
+  {
+    "Date": "2024-11-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "43",
+    "Temperature (°C)": "35.9",
+    "Wind Speed (m/s)": "5.02",
+    "Humidity (%)": "88"
+  },
+  {
+    "Date": "2024-11-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "174",
+    "Temperature (°C)": "16.9",
+    "Wind Speed (m/s)": "5.67",
+    "Humidity (%)": "65"
+  },
+  {
+    "Date": "2024-11-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "57",
+    "Temperature (°C)": "27.2",
+    "Wind Speed (m/s)": "1.45",
+    "Humidity (%)": "64"
+  },
+  {
+    "Date": "2024-11-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "101",
+    "Temperature (°C)": "38.2",
+    "Wind Speed (m/s)": "0.59",
+    "Humidity (%)": "53"
+  },
+  {
+    "Date": "2024-11-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "139",
+    "Temperature (°C)": "39.2",
+    "Wind Speed (m/s)": "5.92",
+    "Humidity (%)": "65"
+  },
+  {
+    "Date": "2024-11-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "63",
+    "Temperature (°C)": "11.1",
+    "Wind Speed (m/s)": "5.82",
+    "Humidity (%)": "55"
+  },
+  {
+    "Date": "2024-11-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "204",
+    "Temperature (°C)": "37.1",
+    "Wind Speed (m/s)": "6.4",
+    "Humidity (%)": "80"
+  },
+  {
+    "Date": "2024-11-15",
+    "City": "Vadodara",
+    "State": "Gujarat",
+    "AQI": "47",
+    "Temperature (°C)": "20.9",
+    "Wind Speed (m/s)": "1.25",
+    "Humidity (%)": "51"
+  },
+  {
+    "Date": "2024-11-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "168",
+    "Temperature (°C)": "34.4",
+    "Wind Speed (m/s)": "6.56",
+    "Humidity (%)": "69"
+  },
+  {
+    "Date": "2024-11-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "158",
+    "Temperature (°C)": "17.3",
+    "Wind Speed (m/s)": "3.85",
+    "Humidity (%)": "36"
+  },
+  {
+    "Date": "2024-11-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "171",
+    "Temperature (°C)": "37.0",
+    "Wind Speed (m/s)": "0.63",
+    "Humidity (%)": "55"
+  },
+  {
+    "Date": "2024-11-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "142",
+    "Temperature (°C)": "27.3",
+    "Wind Speed (m/s)": "1.47",
+    "Humidity (%)": "35"
+  },
+  {
+    "Date": "2024-11-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "92",
+    "Temperature (°C)": "27.4",
+    "Wind Speed (m/s)": "5.5",
+    "Humidity (%)": "31"
+  },
+  {
+    "Date": "2024-11-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "236",
+    "Temperature (°C)": "24.4",
+    "Wind Speed (m/s)": "1.84",
+    "Humidity (%)": "68"
+  },
+  {
+    "Date": "2024-11-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "69",
+    "Temperature (°C)": "17.7",
+    "Wind Speed (m/s)": "4.21",
+    "Humidity (%)": "56"
+  },
+  {
+    "Date": "2024-12-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "216",
+    "Temperature (°C)": "26.3",
+    "Wind Speed (m/s)": "6.18",
+    "Humidity (%)": "85"
+  },
+  {
+    "Date": "2024-12-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "120",
+    "Temperature (°C)": "10.2",
+    "Wind Speed (m/s)": "6.43",
+    "Humidity (%)": "71"
+  },
+  {
+    "Date": "2024-12-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "172",
+    "Temperature (°C)": "17.7",
+    "Wind Speed (m/s)": "1.87",
+    "Humidity (%)": "75"
+  },
+  {
+    "Date": "2024-12-15",
+    "City": "Dehradun",
+    "State": "Uttarakhand",
+    "AQI": "103",
+    "Temperature (°C)": "19.2",
+    "Wind Speed (m/s)": "3.32",
+    "Humidity (%)": "31"
+  },
+  {
+    "Date": "2024-12-15",
+    "City": "Vadodara",
+    "State": "Gujarat",
+    "AQI": "161",
+    "Temperature (°C)": "26.1",
+    "Wind Speed (m/s)": "1.37",
+    "Humidity (%)": "83"
+  },
+  {
+    "Date": "2024-12-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "166",
+    "Temperature (°C)": "38.4",
+    "Wind Speed (m/s)": "4.78",
+    "Humidity (%)": "30"
+  },
+  {
+    "Date": "2024-12-15",
+    "City": "Ahmedabad",
+    "State": "Gujarat",
+    "AQI": "99",
+    "Temperature (°C)": "22.8",
+    "Wind Speed (m/s)": "5.59",
+    "Humidity (%)": "32"
+  },
+  {
+    "Date": "2024-12-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "117",
+    "Temperature (°C)": "15.3",
+    "Wind Speed (m/s)": "6.61",
+    "Humidity (%)": "58"
+  },
+  {
+    "Date": "2024-12-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "113",
+    "Temperature (°C)": "28.5",
+    "Wind Speed (m/s)": "3.36",
+    "Humidity (%)": "53"
+  },
+  {
+    "Date": "2024-12-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "239",
+    "Temperature (°C)": "29.3",
+    "Wind Speed (m/s)": "5.58",
+    "Humidity (%)": "87"
+  },
+  {
+    "Date": "2024-12-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "185",
+    "Temperature (°C)": "33.6",
+    "Wind Speed (m/s)": "2.4",
+    "Humidity (%)": "26"
+  },
+  {
+    "Date": "2024-12-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "149",
+    "Temperature (°C)": "29.1",
+    "Wind Speed (m/s)": "3.83",
+    "Humidity (%)": "74"
+  },
+  {
+    "Date": "2024-12-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "190",
+    "Temperature (°C)": "17.6",
+    "Wind Speed (m/s)": "1.19",
+    "Humidity (%)": "40"
+  },
+  {
+    "Date": "2024-12-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "245",
+    "Temperature (°C)": "23.1",
+    "Wind Speed (m/s)": "4.55",
+    "Humidity (%)": "63"
+  },
+  {
+    "Date": "2024-12-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "198",
+    "Temperature (°C)": "27.8",
+    "Wind Speed (m/s)": "5.45",
+    "Humidity (%)": "72"
+  },
+  {
+    "Date": "2024-12-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "114",
+    "Temperature (°C)": "27.5",
+    "Wind Speed (m/s)": "3.8",
+    "Humidity (%)": "42"
+  },
+  {
+    "Date": "2024-12-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "186",
+    "Temperature (°C)": "20.5",
+    "Wind Speed (m/s)": "2.99",
+    "Humidity (%)": "62"
+  },
+  {
+    "Date": "2024-12-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "129",
+    "Temperature (°C)": "23.6",
+    "Wind Speed (m/s)": "5.3",
+    "Humidity (%)": "89"
+  },
+  {
+    "Date": "2024-12-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "123",
+    "Temperature (°C)": "33.8",
+    "Wind Speed (m/s)": "3.45",
+    "Humidity (%)": "76"
+  },
+  {
+    "Date": "2024-12-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "67",
+    "Temperature (°C)": "15.1",
+    "Wind Speed (m/s)": "6.97",
+    "Humidity (%)": "21"
+  },
+  {
+    "Date": "2025-01-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "170",
+    "Temperature (°C)": "20.7",
+    "Wind Speed (m/s)": "1.15",
+    "Humidity (%)": "21"
+  },
+  {
+    "Date": "2025-01-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "127",
+    "Temperature (°C)": "39.9",
+    "Wind Speed (m/s)": "2.43",
+    "Humidity (%)": "73"
+  },
+  {
+    "Date": "2025-01-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "194",
+    "Temperature (°C)": "33.3",
+    "Wind Speed (m/s)": "6.36",
+    "Humidity (%)": "20"
+  },
+  {
+    "Date": "2025-01-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "70",
+    "Temperature (°C)": "40.8",
+    "Wind Speed (m/s)": "2.65",
+    "Humidity (%)": "28"
+  },
+  {
+    "Date": "2025-01-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "236",
+    "Temperature (°C)": "34.9",
+    "Wind Speed (m/s)": "1.17",
+    "Humidity (%)": "77"
+  },
+  {
+    "Date": "2025-01-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "239",
+    "Temperature (°C)": "38.1",
+    "Wind Speed (m/s)": "3.5",
+    "Humidity (%)": "65"
+  },
+  {
+    "Date": "2025-01-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "228",
+    "Temperature (°C)": "40.8",
+    "Wind Speed (m/s)": "2.33",
+    "Humidity (%)": "72"
+  },
+  {
+    "Date": "2025-01-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "158",
+    "Temperature (°C)": "20.8",
+    "Wind Speed (m/s)": "5.41",
+    "Humidity (%)": "30"
+  },
+  {
+    "Date": "2025-01-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "144",
+    "Temperature (°C)": "31.3",
+    "Wind Speed (m/s)": "0.56",
+    "Humidity (%)": "22"
+  },
+  {
+    "Date": "2025-01-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "138",
+    "Temperature (°C)": "23.1",
+    "Wind Speed (m/s)": "2.31",
+    "Humidity (%)": "28"
+  },
+  {
+    "Date": "2025-01-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "233",
+    "Temperature (°C)": "39.8",
+    "Wind Speed (m/s)": "3.83",
+    "Humidity (%)": "34"
+  },
+  {
+    "Date": "2025-01-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "245",
+    "Temperature (°C)": "37.2",
+    "Wind Speed (m/s)": "1.68",
+    "Humidity (%)": "24"
+  },
+  {
+    "Date": "2025-01-15",
+    "City": "Ahmedabad",
+    "State": "Gujarat",
+    "AQI": "226",
+    "Temperature (°C)": "24.4",
+    "Wind Speed (m/s)": "6.54",
+    "Humidity (%)": "20"
+  },
+  {
+    "Date": "2025-01-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "141",
+    "Temperature (°C)": "28.5",
+    "Wind Speed (m/s)": "1.7",
+    "Humidity (%)": "47"
+  },
+  {
+    "Date": "2025-01-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "166",
+    "Temperature (°C)": "40.3",
+    "Wind Speed (m/s)": "6.5",
+    "Humidity (%)": "39"
+  },
+  {
+    "Date": "2025-01-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "50",
+    "Temperature (°C)": "31.4",
+    "Wind Speed (m/s)": "4.28",
+    "Humidity (%)": "34"
+  },
+  {
+    "Date": "2025-01-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "205",
+    "Temperature (°C)": "10.8",
+    "Wind Speed (m/s)": "3.06",
+    "Humidity (%)": "82"
+  },
+  {
+    "Date": "2025-01-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "188",
+    "Temperature (°C)": "16.8",
+    "Wind Speed (m/s)": "4.18",
+    "Humidity (%)": "89"
+  },
+  {
+    "Date": "2025-01-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "178",
+    "Temperature (°C)": "26.3",
+    "Wind Speed (m/s)": "5.2",
+    "Humidity (%)": "65"
+  },
+  {
+    "Date": "2025-01-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "242",
+    "Temperature (°C)": "32.2",
+    "Wind Speed (m/s)": "5.88",
+    "Humidity (%)": "55"
+  },
+  {
+    "Date": "2025-02-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "52",
+    "Temperature (°C)": "32.9",
+    "Wind Speed (m/s)": "4.73",
+    "Humidity (%)": "37"
+  },
+  {
+    "Date": "2025-02-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "63",
+    "Temperature (°C)": "35.4",
+    "Wind Speed (m/s)": "4.39",
+    "Humidity (%)": "60"
+  },
+  {
+    "Date": "2025-02-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "175",
+    "Temperature (°C)": "29.9",
+    "Wind Speed (m/s)": "1.6",
+    "Humidity (%)": "69"
+  },
+  {
+    "Date": "2025-02-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "143",
+    "Temperature (°C)": "24.3",
+    "Wind Speed (m/s)": "4.16",
+    "Humidity (%)": "89"
+  },
+  {
+    "Date": "2025-02-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "199",
+    "Temperature (°C)": "32.2",
+    "Wind Speed (m/s)": "0.51",
+    "Humidity (%)": "71"
+  },
+  {
+    "Date": "2025-02-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "170",
+    "Temperature (°C)": "11.2",
+    "Wind Speed (m/s)": "2.07",
+    "Humidity (%)": "76"
+  },
+  {
+    "Date": "2025-02-15",
+    "City": "Ahmedabad",
+    "State": "Gujarat",
+    "AQI": "220",
+    "Temperature (°C)": "33.0",
+    "Wind Speed (m/s)": "3.03",
+    "Humidity (%)": "45"
+  },
+  {
+    "Date": "2025-02-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "248",
+    "Temperature (°C)": "17.9",
+    "Wind Speed (m/s)": "4.67",
+    "Humidity (%)": "21"
+  },
+  {
+    "Date": "2025-02-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "197",
+    "Temperature (°C)": "12.8",
+    "Wind Speed (m/s)": "3.71",
+    "Humidity (%)": "52"
+  },
+  {
+    "Date": "2025-02-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "122",
+    "Temperature (°C)": "19.4",
+    "Wind Speed (m/s)": "0.8",
+    "Humidity (%)": "69"
+  },
+  {
+    "Date": "2025-02-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "130",
+    "Temperature (°C)": "17.9",
+    "Wind Speed (m/s)": "4.82",
+    "Humidity (%)": "52"
+  },
+  {
+    "Date": "2025-02-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "61",
+    "Temperature (°C)": "16.9",
+    "Wind Speed (m/s)": "6.09",
+    "Humidity (%)": "87"
+  },
+  {
+    "Date": "2025-02-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "95",
+    "Temperature (°C)": "21.8",
+    "Wind Speed (m/s)": "0.57",
+    "Humidity (%)": "27"
+  },
+  {
+    "Date": "2025-02-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "165",
+    "Temperature (°C)": "12.5",
+    "Wind Speed (m/s)": "4.51",
+    "Humidity (%)": "27"
+  },
+  {
+    "Date": "2025-02-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "179",
+    "Temperature (°C)": "32.8",
+    "Wind Speed (m/s)": "1.3",
+    "Humidity (%)": "72"
+  },
+  {
+    "Date": "2025-02-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "218",
+    "Temperature (°C)": "28.4",
+    "Wind Speed (m/s)": "6.49",
+    "Humidity (%)": "35"
+  },
+  {
+    "Date": "2025-02-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "203",
+    "Temperature (°C)": "30.7",
+    "Wind Speed (m/s)": "4.36",
+    "Humidity (%)": "88"
+  },
+  {
+    "Date": "2025-02-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "69",
+    "Temperature (°C)": "33.6",
+    "Wind Speed (m/s)": "3.62",
+    "Humidity (%)": "22"
+  },
+  {
+    "Date": "2025-02-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "235",
+    "Temperature (°C)": "33.0",
+    "Wind Speed (m/s)": "6.87",
+    "Humidity (%)": "54"
+  },
+  {
+    "Date": "2025-02-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "114",
+    "Temperature (°C)": "10.0",
+    "Wind Speed (m/s)": "4.62",
+    "Humidity (%)": "46"
+  },
+  {
+    "Date": "2025-03-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "239",
+    "Temperature (°C)": "18.9",
+    "Wind Speed (m/s)": "1.05",
+    "Humidity (%)": "33"
+  },
+  {
+    "Date": "2025-03-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "100",
+    "Temperature (°C)": "35.9",
+    "Wind Speed (m/s)": "3.52",
+    "Humidity (%)": "42"
+  },
+  {
+    "Date": "2025-03-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "208",
+    "Temperature (°C)": "32.7",
+    "Wind Speed (m/s)": "4.67",
+    "Humidity (%)": "24"
+  },
+  {
+    "Date": "2025-03-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "194",
+    "Temperature (°C)": "15.0",
+    "Wind Speed (m/s)": "6.61",
+    "Humidity (%)": "85"
+  },
+  {
+    "Date": "2025-03-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "197",
+    "Temperature (°C)": "14.8",
+    "Wind Speed (m/s)": "1.73",
+    "Humidity (%)": "87"
+  },
+  {
+    "Date": "2025-03-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "186",
+    "Temperature (°C)": "18.9",
+    "Wind Speed (m/s)": "0.89",
+    "Humidity (%)": "59"
+  },
+  {
+    "Date": "2025-03-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "229",
+    "Temperature (°C)": "18.2",
+    "Wind Speed (m/s)": "1.16",
+    "Humidity (%)": "71"
+  },
+  {
+    "Date": "2025-03-15",
+    "City": "Dehradun",
+    "State": "Uttarakhand",
+    "AQI": "49",
+    "Temperature (°C)": "39.1",
+    "Wind Speed (m/s)": "5.63",
+    "Humidity (%)": "83"
+  },
+  {
+    "Date": "2025-03-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "244",
+    "Temperature (°C)": "11.7",
+    "Wind Speed (m/s)": "5.64",
+    "Humidity (%)": "70"
+  },
+  {
+    "Date": "2025-03-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "230",
+    "Temperature (°C)": "16.8",
+    "Wind Speed (m/s)": "1.76",
+    "Humidity (%)": "53"
+  },
+  {
+    "Date": "2025-03-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "223",
+    "Temperature (°C)": "35.0",
+    "Wind Speed (m/s)": "6.3",
+    "Humidity (%)": "82"
+  },
+  {
+    "Date": "2025-03-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "99",
+    "Temperature (°C)": "36.3",
+    "Wind Speed (m/s)": "1.51",
+    "Humidity (%)": "78"
+  },
+  {
+    "Date": "2025-03-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "162",
+    "Temperature (°C)": "38.5",
+    "Wind Speed (m/s)": "6.06",
+    "Humidity (%)": "71"
+  },
+  {
+    "Date": "2025-03-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "191",
+    "Temperature (°C)": "36.3",
+    "Wind Speed (m/s)": "6.78",
+    "Humidity (%)": "24"
+  },
+  {
+    "Date": "2025-03-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "95",
+    "Temperature (°C)": "35.3",
+    "Wind Speed (m/s)": "6.6",
+    "Humidity (%)": "41"
+  },
+  {
+    "Date": "2025-03-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "246",
+    "Temperature (°C)": "27.3",
+    "Wind Speed (m/s)": "3.2",
+    "Humidity (%)": "57"
+  },
+  {
+    "Date": "2025-03-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "113",
+    "Temperature (°C)": "10.2",
+    "Wind Speed (m/s)": "5.58",
+    "Humidity (%)": "32"
+  },
+  {
+    "Date": "2025-03-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "174",
+    "Temperature (°C)": "34.5",
+    "Wind Speed (m/s)": "2.24",
+    "Humidity (%)": "63"
+  },
+  {
+    "Date": "2025-03-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "221",
+    "Temperature (°C)": "19.7",
+    "Wind Speed (m/s)": "0.97",
+    "Humidity (%)": "52"
+  },
+  {
+    "Date": "2025-03-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "75",
+    "Temperature (°C)": "33.9",
+    "Wind Speed (m/s)": "6.2",
+    "Humidity (%)": "35"
+  },
+  {
+    "Date": "2025-04-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "172",
+    "Temperature (°C)": "35.6",
+    "Wind Speed (m/s)": "1.52",
+    "Humidity (%)": "22"
+  },
+  {
+    "Date": "2025-04-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "68",
+    "Temperature (°C)": "21.8",
+    "Wind Speed (m/s)": "1.16",
+    "Humidity (%)": "59"
+  },
+  {
+    "Date": "2025-04-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "250",
+    "Temperature (°C)": "28.2",
+    "Wind Speed (m/s)": "1.75",
+    "Humidity (%)": "31"
+  },
+  {
+    "Date": "2025-04-15",
+    "City": "Vadodara",
+    "State": "Gujarat",
+    "AQI": "223",
+    "Temperature (°C)": "30.8",
+    "Wind Speed (m/s)": "5.14",
+    "Humidity (%)": "71"
+  },
+  {
+    "Date": "2025-04-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "241",
+    "Temperature (°C)": "34.1",
+    "Wind Speed (m/s)": "1.42",
+    "Humidity (%)": "39"
+  },
+  {
+    "Date": "2025-04-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "44",
+    "Temperature (°C)": "33.0",
+    "Wind Speed (m/s)": "0.96",
+    "Humidity (%)": "31"
+  },
+  {
+    "Date": "2025-04-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "242",
+    "Temperature (°C)": "20.4",
+    "Wind Speed (m/s)": "3.41",
+    "Humidity (%)": "59"
+  },
+  {
+    "Date": "2025-04-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "164",
+    "Temperature (°C)": "12.5",
+    "Wind Speed (m/s)": "3.71",
+    "Humidity (%)": "49"
+  },
+  {
+    "Date": "2025-04-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "98",
+    "Temperature (°C)": "33.2",
+    "Wind Speed (m/s)": "5.0",
+    "Humidity (%)": "40"
+  },
+  {
+    "Date": "2025-04-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "97",
+    "Temperature (°C)": "36.8",
+    "Wind Speed (m/s)": "6.22",
+    "Humidity (%)": "73"
+  },
+  {
+    "Date": "2025-04-15",
+    "City": "Ahmedabad",
+    "State": "Gujarat",
+    "AQI": "238",
+    "Temperature (°C)": "16.1",
+    "Wind Speed (m/s)": "2.86",
+    "Humidity (%)": "50"
+  },
+  {
+    "Date": "2025-04-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "229",
+    "Temperature (°C)": "34.2",
+    "Wind Speed (m/s)": "3.66",
+    "Humidity (%)": "73"
+  },
+  {
+    "Date": "2025-04-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "106",
+    "Temperature (°C)": "38.1",
+    "Wind Speed (m/s)": "1.52",
+    "Humidity (%)": "87"
+  },
+  {
+    "Date": "2025-04-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "215",
+    "Temperature (°C)": "25.8",
+    "Wind Speed (m/s)": "4.31",
+    "Humidity (%)": "32"
+  },
+  {
+    "Date": "2025-04-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "104",
+    "Temperature (°C)": "25.0",
+    "Wind Speed (m/s)": "0.67",
+    "Humidity (%)": "73"
+  },
+  {
+    "Date": "2025-04-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "216",
+    "Temperature (°C)": "32.2",
+    "Wind Speed (m/s)": "5.06",
+    "Humidity (%)": "36"
+  },
+  {
+    "Date": "2025-04-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "164",
+    "Temperature (°C)": "20.7",
+    "Wind Speed (m/s)": "6.03",
+    "Humidity (%)": "60"
+  },
+  {
+    "Date": "2025-04-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "65",
+    "Temperature (°C)": "21.2",
+    "Wind Speed (m/s)": "6.23",
+    "Humidity (%)": "67"
+  },
+  {
+    "Date": "2025-04-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "63",
+    "Temperature (°C)": "35.0",
+    "Wind Speed (m/s)": "5.32",
+    "Humidity (%)": "84"
+  },
+  {
+    "Date": "2025-04-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "134",
+    "Temperature (°C)": "14.1",
+    "Wind Speed (m/s)": "0.94",
+    "Humidity (%)": "77"
+  },
+  {
+    "Date": "2025-05-15",
+    "City": "Dehradun",
+    "State": "Uttarakhand",
+    "AQI": "70",
+    "Temperature (°C)": "17.9",
+    "Wind Speed (m/s)": "5.14",
+    "Humidity (%)": "85"
+  },
+  {
+    "Date": "2025-05-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "42",
+    "Temperature (°C)": "33.3",
+    "Wind Speed (m/s)": "3.95",
+    "Humidity (%)": "87"
+  },
+  {
+    "Date": "2025-05-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "119",
+    "Temperature (°C)": "38.5",
+    "Wind Speed (m/s)": "4.75",
+    "Humidity (%)": "31"
+  },
+  {
+    "Date": "2025-05-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "203",
+    "Temperature (°C)": "29.7",
+    "Wind Speed (m/s)": "2.59",
+    "Humidity (%)": "49"
+  },
+  {
+    "Date": "2025-05-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "161",
+    "Temperature (°C)": "11.6",
+    "Wind Speed (m/s)": "6.57",
+    "Humidity (%)": "57"
+  },
+  {
+    "Date": "2025-05-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "143",
+    "Temperature (°C)": "38.8",
+    "Wind Speed (m/s)": "2.01",
+    "Humidity (%)": "54"
+  },
+  {
+    "Date": "2025-05-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "58",
+    "Temperature (°C)": "30.1",
+    "Wind Speed (m/s)": "3.94",
+    "Humidity (%)": "46"
+  },
+  {
+    "Date": "2025-05-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "151",
+    "Temperature (°C)": "11.8",
+    "Wind Speed (m/s)": "2.53",
+    "Humidity (%)": "60"
+  },
+  {
+    "Date": "2025-05-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "79",
+    "Temperature (°C)": "17.1",
+    "Wind Speed (m/s)": "3.23",
+    "Humidity (%)": "68"
+  },
+  {
+    "Date": "2025-05-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "75",
+    "Temperature (°C)": "35.7",
+    "Wind Speed (m/s)": "5.22",
+    "Humidity (%)": "33"
+  },
+  {
+    "Date": "2025-05-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "126",
+    "Temperature (°C)": "19.3",
+    "Wind Speed (m/s)": "1.53",
+    "Humidity (%)": "89"
+  },
+  {
+    "Date": "2025-05-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "198",
+    "Temperature (°C)": "37.1",
+    "Wind Speed (m/s)": "3.5",
+    "Humidity (%)": "33"
+  },
+  {
+    "Date": "2025-05-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "216",
+    "Temperature (°C)": "14.6",
+    "Wind Speed (m/s)": "5.95",
+    "Humidity (%)": "73"
+  },
+  {
+    "Date": "2025-05-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "190",
+    "Temperature (°C)": "27.9",
+    "Wind Speed (m/s)": "4.8",
+    "Humidity (%)": "79"
+  },
+  {
+    "Date": "2025-05-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "202",
+    "Temperature (°C)": "40.8",
+    "Wind Speed (m/s)": "6.26",
+    "Humidity (%)": "68"
+  },
+  {
+    "Date": "2025-05-15",
+    "City": "Vadodara",
+    "State": "Gujarat",
+    "AQI": "167",
+    "Temperature (°C)": "17.0",
+    "Wind Speed (m/s)": "5.59",
+    "Humidity (%)": "62"
+  },
+  {
+    "Date": "2025-05-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "186",
+    "Temperature (°C)": "35.2",
+    "Wind Speed (m/s)": "4.31",
+    "Humidity (%)": "68"
+  },
+  {
+    "Date": "2025-05-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "209",
+    "Temperature (°C)": "28.2",
+    "Wind Speed (m/s)": "2.75",
+    "Humidity (%)": "56"
+  },
+  {
+    "Date": "2025-05-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "97",
+    "Temperature (°C)": "21.1",
+    "Wind Speed (m/s)": "6.11",
+    "Humidity (%)": "28"
+  },
+  {
+    "Date": "2025-05-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "155",
+    "Temperature (°C)": "12.6",
+    "Wind Speed (m/s)": "0.83",
+    "Humidity (%)": "20"
+  },
+  {
+    "Date": "2025-06-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "60",
+    "Temperature (°C)": "18.0",
+    "Wind Speed (m/s)": "5.65",
+    "Humidity (%)": "48"
+  },
+  {
+    "Date": "2025-06-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "240",
+    "Temperature (°C)": "30.9",
+    "Wind Speed (m/s)": "0.69",
+    "Humidity (%)": "35"
+  },
+  {
+    "Date": "2025-06-15",
+    "City": "Vadodara",
+    "State": "Gujarat",
+    "AQI": "209",
+    "Temperature (°C)": "36.9",
+    "Wind Speed (m/s)": "5.89",
+    "Humidity (%)": "37"
+  },
+  {
+    "Date": "2025-06-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "154",
+    "Temperature (°C)": "34.6",
+    "Wind Speed (m/s)": "4.87",
+    "Humidity (%)": "53"
+  },
+  {
+    "Date": "2025-06-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "48",
+    "Temperature (°C)": "25.1",
+    "Wind Speed (m/s)": "2.78",
+    "Humidity (%)": "66"
+  },
+  {
+    "Date": "2025-06-15",
+    "City": "Ahmedabad",
+    "State": "Gujarat",
+    "AQI": "143",
+    "Temperature (°C)": "25.6",
+    "Wind Speed (m/s)": "4.44",
+    "Humidity (%)": "84"
+  },
+  {
+    "Date": "2025-06-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "153",
+    "Temperature (°C)": "19.5",
+    "Wind Speed (m/s)": "6.69",
+    "Humidity (%)": "29"
+  },
+  {
+    "Date": "2025-06-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "167",
+    "Temperature (°C)": "24.2",
+    "Wind Speed (m/s)": "4.1",
+    "Humidity (%)": "45"
+  },
+  {
+    "Date": "2025-06-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "202",
+    "Temperature (°C)": "21.5",
+    "Wind Speed (m/s)": "5.77",
+    "Humidity (%)": "77"
+  },
+  {
+    "Date": "2025-06-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "89",
+    "Temperature (°C)": "27.4",
+    "Wind Speed (m/s)": "6.79",
+    "Humidity (%)": "51"
+  },
+  {
+    "Date": "2025-06-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "155",
+    "Temperature (°C)": "38.9",
+    "Wind Speed (m/s)": "5.04",
+    "Humidity (%)": "62"
+  },
+  {
+    "Date": "2025-06-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "195",
+    "Temperature (°C)": "37.7",
+    "Wind Speed (m/s)": "3.71",
+    "Humidity (%)": "28"
+  },
+  {
+    "Date": "2025-06-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "128",
+    "Temperature (°C)": "35.7",
+    "Wind Speed (m/s)": "4.53",
+    "Humidity (%)": "36"
+  },
+  {
+    "Date": "2025-06-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "64",
+    "Temperature (°C)": "36.6",
+    "Wind Speed (m/s)": "5.96",
+    "Humidity (%)": "47"
+  },
+  {
+    "Date": "2025-06-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "235",
+    "Temperature (°C)": "37.6",
+    "Wind Speed (m/s)": "5.55",
+    "Humidity (%)": "64"
+  },
+  {
+    "Date": "2025-06-15",
+    "City": "Dehradun",
+    "State": "Uttarakhand",
+    "AQI": "91",
+    "Temperature (°C)": "25.4",
+    "Wind Speed (m/s)": "5.25",
+    "Humidity (%)": "28"
+  },
+  {
+    "Date": "2025-06-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "227",
+    "Temperature (°C)": "10.0",
+    "Wind Speed (m/s)": "1.52",
+    "Humidity (%)": "63"
+  },
+  {
+    "Date": "2025-06-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "145",
+    "Temperature (°C)": "12.7",
+    "Wind Speed (m/s)": "2.11",
+    "Humidity (%)": "33"
+  },
+  {
+    "Date": "2025-06-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "101",
+    "Temperature (°C)": "28.6",
+    "Wind Speed (m/s)": "5.23",
+    "Humidity (%)": "73"
+  },
+  {
+    "Date": "2025-06-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "212",
+    "Temperature (°C)": "26.0",
+    "Wind Speed (m/s)": "6.7",
+    "Humidity (%)": "41"
+  },
+  {
+    "Date": "2025-07-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "236",
+    "Temperature (°C)": "35.4",
+    "Wind Speed (m/s)": "4.72",
+    "Humidity (%)": "26"
+  },
+  {
+    "Date": "2025-07-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "182",
+    "Temperature (°C)": "27.3",
+    "Wind Speed (m/s)": "5.42",
+    "Humidity (%)": "23"
+  },
+  {
+    "Date": "2025-07-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "250",
+    "Temperature (°C)": "28.8",
+    "Wind Speed (m/s)": "2.49",
+    "Humidity (%)": "83"
+  },
+  {
+    "Date": "2025-07-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "94",
+    "Temperature (°C)": "15.0",
+    "Wind Speed (m/s)": "2.14",
+    "Humidity (%)": "73"
+  },
+  {
+    "Date": "2025-07-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "164",
+    "Temperature (°C)": "24.1",
+    "Wind Speed (m/s)": "2.96",
+    "Humidity (%)": "68"
+  },
+  {
+    "Date": "2025-07-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "155",
+    "Temperature (°C)": "33.1",
+    "Wind Speed (m/s)": "5.32",
+    "Humidity (%)": "47"
+  },
+  {
+    "Date": "2025-07-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "58",
+    "Temperature (°C)": "22.5",
+    "Wind Speed (m/s)": "5.02",
+    "Humidity (%)": "47"
+  },
+  {
+    "Date": "2025-07-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "209",
+    "Temperature (°C)": "34.5",
+    "Wind Speed (m/s)": "0.92",
+    "Humidity (%)": "87"
+  },
+  {
+    "Date": "2025-07-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "89",
+    "Temperature (°C)": "28.3",
+    "Wind Speed (m/s)": "4.98",
+    "Humidity (%)": "26"
+  },
+  {
+    "Date": "2025-07-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "191",
+    "Temperature (°C)": "10.8",
+    "Wind Speed (m/s)": "5.82",
+    "Humidity (%)": "61"
+  },
+  {
+    "Date": "2025-07-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "141",
+    "Temperature (°C)": "17.5",
+    "Wind Speed (m/s)": "4.26",
+    "Humidity (%)": "78"
+  },
+  {
+    "Date": "2025-07-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "205",
+    "Temperature (°C)": "20.5",
+    "Wind Speed (m/s)": "4.67",
+    "Humidity (%)": "40"
+  },
+  {
+    "Date": "2025-07-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "147",
+    "Temperature (°C)": "30.1",
+    "Wind Speed (m/s)": "6.4",
+    "Humidity (%)": "21"
+  },
+  {
+    "Date": "2025-07-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "151",
+    "Temperature (°C)": "37.2",
+    "Wind Speed (m/s)": "3.21",
+    "Humidity (%)": "57"
+  },
+  {
+    "Date": "2025-07-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "116",
+    "Temperature (°C)": "15.5",
+    "Wind Speed (m/s)": "4.99",
+    "Humidity (%)": "90"
+  },
+  {
+    "Date": "2025-07-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "180",
+    "Temperature (°C)": "20.1",
+    "Wind Speed (m/s)": "1.34",
+    "Humidity (%)": "87"
+  },
+  {
+    "Date": "2025-07-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "138",
+    "Temperature (°C)": "30.8",
+    "Wind Speed (m/s)": "1.21",
+    "Humidity (%)": "50"
+  },
+  {
+    "Date": "2025-07-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "200",
+    "Temperature (°C)": "13.0",
+    "Wind Speed (m/s)": "5.67",
+    "Humidity (%)": "55"
+  },
+  {
+    "Date": "2025-07-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "163",
+    "Temperature (°C)": "12.8",
+    "Wind Speed (m/s)": "3.48",
+    "Humidity (%)": "69"
+  },
+  {
+    "Date": "2025-07-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "199",
+    "Temperature (°C)": "12.0",
+    "Wind Speed (m/s)": "2.99",
+    "Humidity (%)": "85"
+  },
+  {
+    "Date": "2025-08-15",
+    "City": "Vadodara",
+    "State": "Gujarat",
+    "AQI": "136",
+    "Temperature (°C)": "36.7",
+    "Wind Speed (m/s)": "2.26",
+    "Humidity (%)": "74"
+  },
+  {
+    "Date": "2025-08-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "118",
+    "Temperature (°C)": "37.6",
+    "Wind Speed (m/s)": "1.01",
+    "Humidity (%)": "46"
+  },
+  {
+    "Date": "2025-08-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "46",
+    "Temperature (°C)": "41.0",
+    "Wind Speed (m/s)": "4.63",
+    "Humidity (%)": "33"
+  },
+  {
+    "Date": "2025-08-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "123",
+    "Temperature (°C)": "26.3",
+    "Wind Speed (m/s)": "6.45",
+    "Humidity (%)": "32"
+  },
+  {
+    "Date": "2025-08-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "108",
+    "Temperature (°C)": "40.5",
+    "Wind Speed (m/s)": "5.27",
+    "Humidity (%)": "23"
+  },
+  {
+    "Date": "2025-08-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "198",
+    "Temperature (°C)": "29.4",
+    "Wind Speed (m/s)": "6.51",
+    "Humidity (%)": "59"
+  },
+  {
+    "Date": "2025-08-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "121",
+    "Temperature (°C)": "23.0",
+    "Wind Speed (m/s)": "2.09",
+    "Humidity (%)": "56"
+  },
+  {
+    "Date": "2025-08-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "128",
+    "Temperature (°C)": "23.9",
+    "Wind Speed (m/s)": "6.31",
+    "Humidity (%)": "81"
+  },
+  {
+    "Date": "2025-08-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "177",
+    "Temperature (°C)": "20.1",
+    "Wind Speed (m/s)": "5.2",
+    "Humidity (%)": "61"
+  },
+  {
+    "Date": "2025-08-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "202",
+    "Temperature (°C)": "19.5",
+    "Wind Speed (m/s)": "2.86",
+    "Humidity (%)": "37"
+  },
+  {
+    "Date": "2025-08-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "250",
+    "Temperature (°C)": "23.1",
+    "Wind Speed (m/s)": "6.36",
+    "Humidity (%)": "28"
+  },
+  {
+    "Date": "2025-08-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "239",
+    "Temperature (°C)": "41.9",
+    "Wind Speed (m/s)": "6.49",
+    "Humidity (%)": "24"
+  },
+  {
+    "Date": "2025-08-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "224",
+    "Temperature (°C)": "33.2",
+    "Wind Speed (m/s)": "2.0",
+    "Humidity (%)": "69"
+  },
+  {
+    "Date": "2025-08-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "62",
+    "Temperature (°C)": "23.5",
+    "Wind Speed (m/s)": "5.62",
+    "Humidity (%)": "49"
+  },
+  {
+    "Date": "2025-08-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "169",
+    "Temperature (°C)": "23.0",
+    "Wind Speed (m/s)": "4.74",
+    "Humidity (%)": "21"
+  },
+  {
+    "Date": "2025-08-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "245",
+    "Temperature (°C)": "27.8",
+    "Wind Speed (m/s)": "4.65",
+    "Humidity (%)": "68"
+  },
+  {
+    "Date": "2025-08-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "165",
+    "Temperature (°C)": "28.5",
+    "Wind Speed (m/s)": "2.94",
+    "Humidity (%)": "77"
+  },
+  {
+    "Date": "2025-08-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "42",
+    "Temperature (°C)": "12.9",
+    "Wind Speed (m/s)": "2.41",
+    "Humidity (%)": "57"
+  },
+  {
+    "Date": "2025-08-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "160",
+    "Temperature (°C)": "39.9",
+    "Wind Speed (m/s)": "3.72",
+    "Humidity (%)": "57"
+  },
+  {
+    "Date": "2025-08-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "247",
+    "Temperature (°C)": "41.8",
+    "Wind Speed (m/s)": "5.87",
+    "Humidity (%)": "77"
+  },
+  {
+    "Date": "2025-09-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "197",
+    "Temperature (°C)": "19.5",
+    "Wind Speed (m/s)": "2.05",
+    "Humidity (%)": "47"
+  },
+  {
+    "Date": "2025-09-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "183",
+    "Temperature (°C)": "19.6",
+    "Wind Speed (m/s)": "2.79",
+    "Humidity (%)": "41"
+  },
+  {
+    "Date": "2025-09-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "132",
+    "Temperature (°C)": "20.5",
+    "Wind Speed (m/s)": "2.23",
+    "Humidity (%)": "39"
+  },
+  {
+    "Date": "2025-09-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "103",
+    "Temperature (°C)": "12.0",
+    "Wind Speed (m/s)": "3.4",
+    "Humidity (%)": "60"
+  },
+  {
+    "Date": "2025-09-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "164",
+    "Temperature (°C)": "32.3",
+    "Wind Speed (m/s)": "3.66",
+    "Humidity (%)": "65"
+  },
+  {
+    "Date": "2025-09-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "78",
+    "Temperature (°C)": "27.8",
+    "Wind Speed (m/s)": "3.11",
+    "Humidity (%)": "87"
+  },
+  {
+    "Date": "2025-09-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "151",
+    "Temperature (°C)": "38.5",
+    "Wind Speed (m/s)": "2.26",
+    "Humidity (%)": "35"
+  },
+  {
+    "Date": "2025-09-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "167",
+    "Temperature (°C)": "10.1",
+    "Wind Speed (m/s)": "1.72",
+    "Humidity (%)": "82"
+  },
+  {
+    "Date": "2025-09-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "121",
+    "Temperature (°C)": "14.6",
+    "Wind Speed (m/s)": "3.25",
+    "Humidity (%)": "61"
+  },
+  {
+    "Date": "2025-09-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "218",
+    "Temperature (°C)": "29.9",
+    "Wind Speed (m/s)": "5.52",
+    "Humidity (%)": "42"
+  },
+  {
+    "Date": "2025-09-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "53",
+    "Temperature (°C)": "25.0",
+    "Wind Speed (m/s)": "5.06",
+    "Humidity (%)": "29"
+  },
+  {
+    "Date": "2025-09-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "141",
+    "Temperature (°C)": "32.5",
+    "Wind Speed (m/s)": "2.52",
+    "Humidity (%)": "43"
+  },
+  {
+    "Date": "2025-09-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "147",
+    "Temperature (°C)": "41.2",
+    "Wind Speed (m/s)": "1.52",
+    "Humidity (%)": "39"
+  },
+  {
+    "Date": "2025-09-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "226",
+    "Temperature (°C)": "23.5",
+    "Wind Speed (m/s)": "2.12",
+    "Humidity (%)": "79"
+  },
+  {
+    "Date": "2025-09-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "185",
+    "Temperature (°C)": "34.1",
+    "Wind Speed (m/s)": "3.45",
+    "Humidity (%)": "52"
+  },
+  {
+    "Date": "2025-09-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "222",
+    "Temperature (°C)": "32.9",
+    "Wind Speed (m/s)": "5.08",
+    "Humidity (%)": "78"
+  },
+  {
+    "Date": "2025-09-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "101",
+    "Temperature (°C)": "26.1",
+    "Wind Speed (m/s)": "4.74",
+    "Humidity (%)": "89"
+  },
+  {
+    "Date": "2025-09-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "136",
+    "Temperature (°C)": "31.4",
+    "Wind Speed (m/s)": "5.33",
+    "Humidity (%)": "60"
+  },
+  {
+    "Date": "2025-09-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "46",
+    "Temperature (°C)": "35.2",
+    "Wind Speed (m/s)": "2.28",
+    "Humidity (%)": "82"
+  },
+  {
+    "Date": "2025-09-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "168",
+    "Temperature (°C)": "21.1",
+    "Wind Speed (m/s)": "3.15",
+    "Humidity (%)": "75"
+  },
+  {
+    "Date": "2025-10-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "110",
+    "Temperature (°C)": "33.3",
+    "Wind Speed (m/s)": "6.44",
+    "Humidity (%)": "46"
+  },
+  {
+    "Date": "2025-10-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "44",
+    "Temperature (°C)": "17.6",
+    "Wind Speed (m/s)": "3.21",
+    "Humidity (%)": "85"
+  },
+  {
+    "Date": "2025-10-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "212",
+    "Temperature (°C)": "33.4",
+    "Wind Speed (m/s)": "6.14",
+    "Humidity (%)": "20"
+  },
+  {
+    "Date": "2025-10-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "206",
+    "Temperature (°C)": "23.6",
+    "Wind Speed (m/s)": "5.61",
+    "Humidity (%)": "20"
+  },
+  {
+    "Date": "2025-10-15",
+    "City": "Delhi",
+    "State": "Delhi",
+    "AQI": "149",
+    "Temperature (°C)": "10.5",
+    "Wind Speed (m/s)": "2.29",
+    "Humidity (%)": "70"
+  },
+  {
+    "Date": "2025-10-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "192",
+    "Temperature (°C)": "16.3",
+    "Wind Speed (m/s)": "3.33",
+    "Humidity (%)": "49"
+  },
+  {
+    "Date": "2025-10-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "186",
+    "Temperature (°C)": "21.7",
+    "Wind Speed (m/s)": "5.06",
+    "Humidity (%)": "87"
+  },
+  {
+    "Date": "2025-10-15",
+    "City": "Ahmedabad",
+    "State": "Gujarat",
+    "AQI": "211",
+    "Temperature (°C)": "25.2",
+    "Wind Speed (m/s)": "3.43",
+    "Humidity (%)": "85"
+  },
+  {
+    "Date": "2025-10-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "171",
+    "Temperature (°C)": "30.7",
+    "Wind Speed (m/s)": "1.95",
+    "Humidity (%)": "86"
+  },
+  {
+    "Date": "2025-10-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "142",
+    "Temperature (°C)": "34.9",
+    "Wind Speed (m/s)": "5.86",
+    "Humidity (%)": "51"
+  },
+  {
+    "Date": "2025-10-15",
+    "City": "Hyderabad",
+    "State": "Telangana",
+    "AQI": "156",
+    "Temperature (°C)": "22.2",
+    "Wind Speed (m/s)": "1.41",
+    "Humidity (%)": "52"
+  },
+  {
+    "Date": "2025-10-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "119",
+    "Temperature (°C)": "22.6",
+    "Wind Speed (m/s)": "0.81",
+    "Humidity (%)": "80"
+  },
+  {
+    "Date": "2025-10-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "145",
+    "Temperature (°C)": "34.9",
+    "Wind Speed (m/s)": "4.95",
+    "Humidity (%)": "70"
+  },
+  {
+    "Date": "2025-10-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "69",
+    "Temperature (°C)": "34.1",
+    "Wind Speed (m/s)": "5.46",
+    "Humidity (%)": "53"
+  },
+  {
+    "Date": "2025-10-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "205",
+    "Temperature (°C)": "10.9",
+    "Wind Speed (m/s)": "6.55",
+    "Humidity (%)": "66"
+  },
+  {
+    "Date": "2025-10-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "190",
+    "Temperature (°C)": "36.7",
+    "Wind Speed (m/s)": "4.89",
+    "Humidity (%)": "48"
+  },
+  {
+    "Date": "2025-10-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "107",
+    "Temperature (°C)": "12.8",
+    "Wind Speed (m/s)": "3.41",
+    "Humidity (%)": "27"
+  },
+  {
+    "Date": "2025-10-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "123",
+    "Temperature (°C)": "27.8",
+    "Wind Speed (m/s)": "3.99",
+    "Humidity (%)": "34"
+  },
+  {
+    "Date": "2025-10-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "49",
+    "Temperature (°C)": "18.1",
+    "Wind Speed (m/s)": "1.41",
+    "Humidity (%)": "29"
+  },
+  {
+    "Date": "2025-10-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "174",
+    "Temperature (°C)": "12.9",
+    "Wind Speed (m/s)": "6.33",
+    "Humidity (%)": "46"
+  },
+  {
+    "Date": "2025-11-15",
+    "City": "Dehradun",
+    "State": "Uttarakhand",
+    "AQI": "157",
+    "Temperature (°C)": "21.8",
+    "Wind Speed (m/s)": "5.99",
+    "Humidity (%)": "26"
+  },
+  {
+    "Date": "2025-11-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "88",
+    "Temperature (°C)": "12.8",
+    "Wind Speed (m/s)": "6.85",
+    "Humidity (%)": "52"
+  },
+  {
+    "Date": "2025-11-15",
+    "City": "Agra",
+    "State": "Uttar Pradesh",
+    "AQI": "195",
+    "Temperature (°C)": "23.7",
+    "Wind Speed (m/s)": "3.04",
+    "Humidity (%)": "48"
+  },
+  {
+    "Date": "2025-11-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "236",
+    "Temperature (°C)": "14.9",
+    "Wind Speed (m/s)": "2.25",
+    "Humidity (%)": "29"
+  },
+  {
+    "Date": "2025-11-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "55",
+    "Temperature (°C)": "11.8",
+    "Wind Speed (m/s)": "5.66",
+    "Humidity (%)": "62"
+  },
+  {
+    "Date": "2025-11-15",
+    "City": "Amritsar",
+    "State": "Punjab",
+    "AQI": "211",
+    "Temperature (°C)": "27.1",
+    "Wind Speed (m/s)": "3.04",
+    "Humidity (%)": "26"
+  },
+  {
+    "Date": "2025-11-15",
+    "City": "Ahmedabad",
+    "State": "Gujarat",
+    "AQI": "135",
+    "Temperature (°C)": "38.7",
+    "Wind Speed (m/s)": "2.26",
+    "Humidity (%)": "30"
+  },
+  {
+    "Date": "2025-11-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "46",
+    "Temperature (°C)": "15.6",
+    "Wind Speed (m/s)": "2.48",
+    "Humidity (%)": "77"
+  },
+  {
+    "Date": "2025-11-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "236",
+    "Temperature (°C)": "41.4",
+    "Wind Speed (m/s)": "4.48",
+    "Humidity (%)": "21"
+  },
+  {
+    "Date": "2025-11-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "99",
+    "Temperature (°C)": "13.1",
+    "Wind Speed (m/s)": "3.66",
+    "Humidity (%)": "58"
+  },
+  {
+    "Date": "2025-11-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "96",
+    "Temperature (°C)": "29.8",
+    "Wind Speed (m/s)": "3.04",
+    "Humidity (%)": "30"
+  },
+  {
+    "Date": "2025-11-15",
+    "City": "Bhubaneswar",
+    "State": "Odisha",
+    "AQI": "215",
+    "Temperature (°C)": "17.8",
+    "Wind Speed (m/s)": "4.4",
+    "Humidity (%)": "20"
+  },
+  {
+    "Date": "2025-11-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "80",
+    "Temperature (°C)": "36.5",
+    "Wind Speed (m/s)": "4.04",
+    "Humidity (%)": "73"
+  },
+  {
+    "Date": "2025-11-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "51",
+    "Temperature (°C)": "18.7",
+    "Wind Speed (m/s)": "4.43",
+    "Humidity (%)": "82"
+  },
+  {
+    "Date": "2025-11-15",
+    "City": "Jodhpur",
+    "State": "Rajasthan",
+    "AQI": "210",
+    "Temperature (°C)": "11.0",
+    "Wind Speed (m/s)": "3.25",
+    "Humidity (%)": "61"
+  },
+  {
+    "Date": "2025-11-15",
+    "City": "Chennai",
+    "State": "Tamil Nadu",
+    "AQI": "117",
+    "Temperature (°C)": "26.5",
+    "Wind Speed (m/s)": "2.16",
+    "Humidity (%)": "30"
+  },
+  {
+    "Date": "2025-11-15",
+    "City": "Bhopal",
+    "State": "Madhya Pradesh",
+    "AQI": "235",
+    "Temperature (°C)": "26.0",
+    "Wind Speed (m/s)": "0.54",
+    "Humidity (%)": "34"
+  },
+  {
+    "Date": "2025-11-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "65",
+    "Temperature (°C)": "18.2",
+    "Wind Speed (m/s)": "5.7",
+    "Humidity (%)": "75"
+  },
+  {
+    "Date": "2025-11-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "97",
+    "Temperature (°C)": "31.8",
+    "Wind Speed (m/s)": "1.51",
+    "Humidity (%)": "34"
+  },
+  {
+    "Date": "2025-11-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "140",
+    "Temperature (°C)": "15.2",
+    "Wind Speed (m/s)": "5.37",
+    "Humidity (%)": "29"
+  },
+  {
+    "Date": "2025-12-15",
+    "City": "Lucknow",
+    "State": "Uttar Pradesh",
+    "AQI": "84",
+    "Temperature (°C)": "39.6",
+    "Wind Speed (m/s)": "2.0",
+    "Humidity (%)": "63"
+  },
+  {
+    "Date": "2025-12-15",
+    "City": "Mumbai",
+    "State": "Maharashtra",
+    "AQI": "211",
+    "Temperature (°C)": "10.5",
+    "Wind Speed (m/s)": "6.89",
+    "Humidity (%)": "22"
+  },
+  {
+    "Date": "2025-12-15",
+    "City": "Indore",
+    "State": "Madhya Pradesh",
+    "AQI": "71",
+    "Temperature (°C)": "31.4",
+    "Wind Speed (m/s)": "0.64",
+    "Humidity (%)": "85"
+  },
+  {
+    "Date": "2025-12-15",
+    "City": "Ahmedabad",
+    "State": "Gujarat",
+    "AQI": "212",
+    "Temperature (°C)": "39.2",
+    "Wind Speed (m/s)": "1.82",
+    "Humidity (%)": "89"
+  },
+  {
+    "Date": "2025-12-15",
+    "City": "Kanpur",
+    "State": "Uttar Pradesh",
+    "AQI": "129",
+    "Temperature (°C)": "37.2",
+    "Wind Speed (m/s)": "2.75",
+    "Humidity (%)": "45"
+  },
+  {
+    "Date": "2025-12-15",
+    "City": "Rajkot",
+    "State": "Gujarat",
+    "AQI": "168",
+    "Temperature (°C)": "26.1",
+    "Wind Speed (m/s)": "6.79",
+    "Humidity (%)": "31"
+  },
+  {
+    "Date": "2025-12-15",
+    "City": "Nagpur",
+    "State": "Maharashtra",
+    "AQI": "161",
+    "Temperature (°C)": "34.8",
+    "Wind Speed (m/s)": "3.76",
+    "Humidity (%)": "84"
+  },
+  {
+    "Date": "2025-12-15",
+    "City": "Varanasi",
+    "State": "Uttar Pradesh",
+    "AQI": "82",
+    "Temperature (°C)": "15.5",
+    "Wind Speed (m/s)": "1.05",
+    "Humidity (%)": "87"
+  },
+  {
+    "Date": "2025-12-15",
+    "City": "Patna",
+    "State": "Bihar",
+    "AQI": "139",
+    "Temperature (°C)": "10.8",
+    "Wind Speed (m/s)": "4.91",
+    "Humidity (%)": "36"
+  },
+  {
+    "Date": "2025-12-15",
+    "City": "Gwalior",
+    "State": "Madhya Pradesh",
+    "AQI": "47",
+    "Temperature (°C)": "31.5",
+    "Wind Speed (m/s)": "2.47",
+    "Humidity (%)": "88"
+  },
+  {
+    "Date": "2025-12-15",
+    "City": "Bengaluru",
+    "State": "Karnataka",
+    "AQI": "147",
+    "Temperature (°C)": "41.8",
+    "Wind Speed (m/s)": "2.15",
+    "Humidity (%)": "63"
+  },
+  {
+    "Date": "2025-12-15",
+    "City": "Chandigarh",
+    "State": "Chandigarh",
+    "AQI": "250",
+    "Temperature (°C)": "20.9",
+    "Wind Speed (m/s)": "0.81",
+    "Humidity (%)": "27"
+  },
+  {
+    "Date": "2025-12-15",
+    "City": "Guwahati",
+    "State": "Assam",
+    "AQI": "49",
+    "Temperature (°C)": "40.6",
+    "Wind Speed (m/s)": "6.85",
+    "Humidity (%)": "20"
+  },
+  {
+    "Date": "2025-12-15",
+    "City": "Jaipur",
+    "State": "Rajasthan",
+    "AQI": "51",
+    "Temperature (°C)": "17.1",
+    "Wind Speed (m/s)": "4.69",
+    "Humidity (%)": "67"
+  },
+  {
+    "Date": "2025-12-15",
+    "City": "Srinagar",
+    "State": "Jammu and Kashmir",
+    "AQI": "132",
+    "Temperature (°C)": "40.7",
+    "Wind Speed (m/s)": "4.8",
+    "Humidity (%)": "88"
+  },
+  {
+    "Date": "2025-12-15",
+    "City": "Nashik",
+    "State": "Maharashtra",
+    "AQI": "201",
+    "Temperature (°C)": "35.0",
+    "Wind Speed (m/s)": "2.16",
+    "Humidity (%)": "75"
+  },
+  {
+    "Date": "2025-12-15",
+    "City": "Ranchi",
+    "State": "Jharkhand",
+    "AQI": "104",
+    "Temperature (°C)": "14.0",
+    "Wind Speed (m/s)": "5.96",
+    "Humidity (%)": "71"
+  },
+  {
+    "Date": "2025-12-15",
+    "City": "Kolkata",
+    "State": "West Bengal",
+    "AQI": "129",
+    "Temperature (°C)": "11.4",
+    "Wind Speed (m/s)": "6.96",
+    "Humidity (%)": "67"
+  },
+  {
+    "Date": "2025-12-15",
+    "City": "Ludhiana",
+    "State": "Punjab",
+    "AQI": "178",
+    "Temperature (°C)": "30.0",
+    "Wind Speed (m/s)": "4.12",
+    "Humidity (%)": "88"
+  },
+  {
+    "Date": "2025-12-15",
+    "City": "Pune",
+    "State": "Maharashtra",
+    "AQI": "116",
+    "Temperature (°C)": "40.3",
+    "Wind Speed (m/s)": "5.65",
+    "Humidity (%)": "71"
+  }
+]
